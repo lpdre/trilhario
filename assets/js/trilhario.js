@@ -481,9 +481,8 @@ function googleMapsDeparture(x,spot){
  return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query);
 }
 const TRILHARIO_DELETE_ICON='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18m-2 0-1 15H6L5 6m3 0V4h8v2m-6 4v7m4-7v7"/></svg>';
-// Guia discreto: visível na primeira visita; o utilizador pode voltar a abri-lo.
-const INTRO_HELP_KEY='trilhario_intro_v33_closed';
-let introHelpVisible=!storage(INTRO_HELP_KEY,false);
+// A agenda tem prioridade; abrir a ajuda apenas quando for pedida.
+let introHelpVisible=false;
 function syncIntroHelp(){
  const guide=$('introGuide'),trigger=$('introHelpOpen');
  guide.hidden=!introHelpVisible;
@@ -496,7 +495,6 @@ function initIntroHelp(){
  });
  $('introHelpClose').addEventListener('click',()=>{
   introHelpVisible=false;
-  persistValue(INTRO_HELP_KEY,true);
   syncIntroHelp();$('introHelpOpen').focus({preventScroll:true});
  });
  syncIntroHelp();
@@ -546,6 +544,7 @@ function warmUpcomingWeekendPhotos(){
 function eventRow(x){
  const spot=displayDeparture(x),verified=!!x.verified;
  const photoUrl=eventPhotoUrl(x);
+ const eventUrl=safeExternalUrl(x.url);
  const status=String(x.status||'').trim();
  const availability=/^(?:esgotado|lotado|cancelado|adiado)$/i.test(status)
   ? `<span class="walk-event-state" aria-label="Estado do evento">${esc(status==='Lotado'?'Esgotado':status)}</span>` : '';
@@ -571,7 +570,7 @@ function eventRow(x){
  return `<article class="walk-row v51-card v56-card" data-eid="${esc(x.id)}">
   <div class="walk-date"><strong>${dt.getDate()}</strong><span>${month}</span><small>${weekday}</small></div>
   <div class="walk-main">
-   <h3 title="${esc(legibleEventTitle(x))}">${safeExternalUrl(x.url)?`<a class="walk-title-link" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer" title="${esc(legibleEventTitle(x))}">${esc(legibleEventTitle(x))}</a>`:esc(legibleEventTitle(x))}</h3>
+   <h3 title="${esc(legibleEventTitle(x))}">${eventUrl?`<a class="walk-title-link" href="${esc(eventUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(legibleEventTitle(x))}">${esc(legibleEventTitle(x))}</a>`:esc(legibleEventTitle(x))}</h3>
    <div class="walk-card-details">
    <p class="walk-organizer"><span class="walk-caption">Organizador:</span> ${organizerUrl?`<a class="walk-text-link" href="${esc(organizerUrl)}" target="_blank" rel="noopener noreferrer" title="Abrir site de ${esc(x.organizer)}">${esc(x.organizer)}</a>`:`<strong>${esc(x.organizer)}</strong>`}${eventFreshnessNote(x)}${availability}</p>
    <p class="walk-start"><span class="walk-caption">Local de partida:</span> ${mapsUrl?`<a class="walk-text-link" href="${esc(mapsUrl)}" target="_blank" rel="noopener noreferrer" title="Localizar no Google Maps">${esc(spot)}</a>`:`<strong>${esc(spot)}</strong>`}${verified?'':!isPlacePlaceholder(spot)?'':''}</p>
@@ -579,6 +578,7 @@ function eventRow(x){
    ${multi?'':`<p class="v51-difficulty"><span class="walk-caption">Dificuldade:</span> <strong>${esc(names[x.difficulty]||'Por indicar')}</strong></p>`}
    </div>
    ${photoUrl?`<img class="walk-photo" src="${esc(photoUrl)}" alt="Imagem ilustrativa publicada pelo organizador para ${esc(x.title)}" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="strict-origin-when-cross-origin" width="94" height="94" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'v51-no-photo',textContent:'↗'}))">`:'<div class="v51-no-photo" aria-hidden="true">↗</div>'}
+   ${eventUrl?`<a class="walk-open" href="${esc(eventUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Ver anúncio: ${esc(legibleEventTitle(x))}">Ver anúncio <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>`:''}
   </div>
   ${multi?'':`<div class="walk-metrics">
    <span><small>Distância</small><b>${distance}</b></span>
@@ -768,6 +768,11 @@ function loadMoreWalks(){
 function render(){agendaCurrentFingerprint=agendaUpcomingFingerprint();agendaDisplayedDate=agendaClock().date;updateWeekendQuickFilters();const events=sortedWalks(selected());
  // O calendário usa os outros filtros, mas não restringe os resultados ao dia destacado.
  const displayedEvents=state.view==='calendar'?sortedWalks(selected({ignoreDay:true})):events;
+ const resultCount=$('agendaResultCount');
+ if(resultCount){
+  resultCount.hidden=remoteFeedState!=='ready'||state.view!=='list';
+  resultCount.textContent=events.length===1?'1 caminhada':events.length+' caminhadas';
+ }
  renderCatalogStatus();
  const applied=[state.day!=='all',state.weekend!=='all',state.organizer!=='all',state.kmMin>0||state.kmMax<KM_CAP,state.gainMin>0||state.gainMax<GAIN_CAP].filter(Boolean).length;
  $('filtersCounterMini').textContent=applied?String(applied):'';$('filtersCounterMini').hidden=!applied;
@@ -1074,7 +1079,7 @@ function travelRow(e){
   const status=!hasOrigin?'Define a origem acima para calcular a deslocação.':
    unavailable?(ambiguousDeparture(e)?'Vários pontos de encontro ou travessia de barco · sem cálculo rodoviário.':'Local de partida por confirmar · sem cálculo.'):
    tripOriginProblem||error||'A calcular viagem…';
-  body=`<div class="v53-trip-empty"><span class="v53-trip-empty-icon" aria-hidden="true">↗</span><span>${esc(status)}</span></div>`;
+  body=`<div class="v53-trip-empty"><span class="v53-trip-empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span><span>${esc(status)}</span></div>`;
   if(hasOrigin&&!unavailable&&error&&!tripOriginProblem)action=`<button type="button" data-event-action="calculateOneRoute" data-event-id="${esc(e.id)}">Tentar novamente</button>`;
  }
  const forecastSlot=weatherWeekendEligible(e.date)?
@@ -1115,7 +1120,7 @@ function editTripOrigin(){
  originEditing=true;updateTravelHeader();$('tripOrigin').focus();$('tripOrigin').select();
 }
 function openTravelPanel(){editTripOrigin();}
-function cancelTripOrigin(){originEditing=false;updateTravelHeader();}
+function cancelTripOrigin(){originEditing=false;updateTravelHeader();$('originEdit').focus({preventScroll:true});}
 function cancelCarEditor(which){
  if(which==='consumption'||!which){$('consumptionForm').hidden=true;$('tripConsumptionEdit').hidden=false;}
  if(which==='fuel'||!which){$('fuelPriceForm').hidden=true;$('priceDisplay').hidden=false;}
@@ -1192,10 +1197,11 @@ function resetFuelPrice(){
 }
 function prettyFuelDate(date){const m=String(date||'').match(/^(\d{4})-(\d{2})-(\d{2})/);return m?(m[3]+'/'+m[2]+'/'+m[1]):String(date||'—');}
 function updateTravelHeader(){
- const hasOrigin=!!String(travelPrefs.origin||'').trim(),showForm=!hasOrigin||originEditing;
+ const hasOrigin=!!String(travelPrefs.origin||'').trim(),showForm=originEditing;
  $('originEditor').hidden=!showForm;
  $('originCurrent').textContent=hasOrigin?travelPrefs.origin:'Definir partida';
- $('originCancel').hidden=!hasOrigin;
+ $('originCancel').hidden=!showForm;
+ $('originEdit').setAttribute('aria-expanded',String(showForm));
  if(!originEditing)$('tripOrigin').value=travelPrefs.origin||'';
  $('travelSub').textContent=fmtN(travelPrefs.consumption)+' L/100 km';
  $('tripConsumptionValue').textContent=fmtN(travelPrefs.consumption)+' L/100 km';
