@@ -23,7 +23,9 @@ from urllib.parse import urldefrag, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
-from qualidade_anuncios import MULTIDAY, GENERIC_TITLE, title_date_conflicts, is_multiday_program
+from qualidade_anuncios import (
+    MULTIDAY, GENERIC_TITLE, title_date_conflicts, is_multiday_program, is_climbing_only,
+)
 from precos import normalizar_texto_precos
 from identidade_eventos import sessoes_diferentes, event_aliases, sanitize_aliases, refresh_observed_values
 
@@ -592,7 +594,7 @@ def valid_new_event(item: dict) -> bool:
         except (TypeError, ValueError):
             return False
     title = clean(item.get("title", ""))
-    if not 7 <= len(title) <= 140 or NON_WALK_TITLES.search(title):
+    if not 7 <= len(title) <= 140 or NON_WALK_TITLES.search(title) or is_climbing_only(item):
         return False
     multi = is_multiday_program(item)
     if item.get("km") is not None and not (0 < float(item["km"]) <= (250 if multi else 40)):
@@ -1147,6 +1149,9 @@ def main() -> int:
                     if is_disallowed_aggregator_event(item):
                         logging.info('A excluir registo antigo da fonte desactivada: %s',item.get('url'))
                         continue
+                    if is_climbing_only(item):
+                        logging.info("A excluir registo de escalada: %s", item.get("url"))
+                        continue
                     # Preservar apenas anúncios que já tinham sido confirmados
                     # na página oficial; não reintroduzir registos suspeitos.
                     if item.get("organizer") == MONTANHAS_ORG and item.get('date_verified') != 'official_detail':
@@ -1178,6 +1183,7 @@ def main() -> int:
             elif mode=='sal': found=collect_sal(source)
             elif mode in ('programa','lousada'): found=collect_simple_program(source)
             else: found=collect_source(source)
+            found = [item for item in found if not is_climbing_only(item)]
             name=source['organizer']
             if found:
                 succeeded += 1

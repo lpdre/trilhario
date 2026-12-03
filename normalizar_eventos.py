@@ -20,7 +20,7 @@ from urllib.parse import urlsplit, unquote, urljoin
 import time
 from localizacoes import limpar_local, normalizar_local_evento
 from identidade_eventos import sessoes_diferentes, sanitize_aliases, refresh_observed_values
-from qualidade_anuncios import GENERIC_TITLE, title_date_conflicts, is_multiday_program
+from qualidade_anuncios import GENERIC_TITLE, title_date_conflicts, is_multiday_program, is_climbing_only
 from precos import normalizar_texto_precos
 
 ROOT = Path(__file__).resolve().parent
@@ -746,7 +746,9 @@ def main():
     # acrescentar dados por JavaScript depois de publicar o JSON.
     from consolidar_catalogo import integrate, load_registry, normalized_title, url_key
     events[:], verified_corrections, exception_report = integrate(events, load_registry())
-    events[:]=merge_exact_duplicates(events, preferred_ids=preferred_ids)
+    events[:]=merge_exact_duplicates(
+        [entry for entry in events if not is_climbing_only(entry)], preferred_ids=preferred_ids,
+    )
     # Programas multidiários são elegíveis. Neles, o título pode indicar
     # datas posteriores ao começo. Validar conflitos só nas saídas de um dia.
     excluded_date_conflicts = [e for e in events

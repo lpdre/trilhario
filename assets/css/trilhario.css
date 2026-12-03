@@ -1313,11 +1313,12 @@ body.organizers-mode .org-page{display:block;padding-bottom:58px}
 
 /* v72 — cabeçalho numa linha e tipografia consolidada na interface activa. */
 :root{
- --ui-caption:10px;
- --ui-small:11px;
- --ui-body:12px;
- --ui-metric:13px;
- --ui-card-title:16px;
+ --ui-caption:.8125rem;
+ --ui-small:.875rem;
+ --ui-body:1rem;
+ --ui-metric:1.0625rem;
+ --ui-card-title:1.3125rem;
+ --ui-tap:2.75rem;
 }
 /* Cabeçalho: identidade sem ponto e ajuda ao lado, não numa segunda linha. */
 .hero .hero-inner{padding-top:10px;padding-bottom:10px;gap:0}
@@ -1820,49 +1821,6 @@ body.organizers-mode .org-page{display:block;padding-bottom:58px}
 .results .v51-quick-filters.v64-quick-filters .v75-distance-group button.v83-arrow-prev,
 .results .v51-quick-filters.v64-quick-filters .v75-weekend-group button.v83-arrow-prev{left:0;right:auto;}
 
-/* v92 — controlos mais baixos, mantendo as duas faixas alinhadas.
-   A redução aplica-se às alturas, não ao tamanho das legendas. */
-.results .v51-quick-filters.v64-quick-filters{gap:4px;margin-bottom:6px}
-.results .v51-quick-filters.v64-quick-filters .v83-label,
-.results .v51-quick-filters.v64-quick-filters .v83-scroll-shell,
-.results .v51-quick-filters.v64-quick-filters .v83-strip,
-.results .v51-quick-filters.v64-quick-filters .v83-strip > button{
- height:30px;min-height:30px;
-}
-.results .v51-quick-filters.v64-quick-filters .v83-strip > button{padding:2px 2px}
-.results .v51-quick-filters.v64-quick-filters .v83-arrow,
-.results .v51-quick-filters.v64-quick-filters .v75-distance-group button.v83-arrow,
-.results .v51-quick-filters.v64-quick-filters .v75-weekend-group button.v83-arrow{
- height:30px;min-height:30px;
-}
-.results .content-head.v65-toolbar{padding:5px;margin-bottom:7px}
-.results .v65-toolbar .toolbar-filter.v64-filter,
-.results .v65-toolbar .toolbar-sort.v65-sort{
- height:32px;min-height:32px;
-}
-.results .v65-toolbar .toolbar-sort.v65-sort select{height:30px}
-.results .v65-toolbar .view-switch.v64-view-switch{padding:2px}
-.results .v65-toolbar .v64-view-switch button{
- min-height:26px;padding-block:2px;
-}
-@media(max-width:540px){
- .results .v51-quick-filters.v64-quick-filters .v83-label,
- .results .v51-quick-filters.v64-quick-filters .v83-scroll-shell,
- .results .v51-quick-filters.v64-quick-filters .v83-strip,
- .results .v51-quick-filters.v64-quick-filters .v83-strip > button{
-  height:29px;min-height:29px;
- }
- .results .v51-quick-filters.v64-quick-filters .v83-arrow,
- .results .v51-quick-filters.v64-quick-filters .v75-distance-group button.v83-arrow,
- .results .v51-quick-filters.v64-quick-filters .v75-weekend-group button.v83-arrow{
-  height:29px;min-height:29px;
- }
- .results .content-head.v65-toolbar{padding:4px;margin-bottom:6px}
- .results .v65-toolbar .toolbar-filter.v64-filter,
- .results .v65-toolbar .toolbar-sort.v65-sort{height:30px;min-height:30px}
- .results .v65-toolbar .v64-view-switch button{min-height:24px;padding-block:2px}
-}
-
 /* Estado confirmado pelo organizador: perceptível também em ecrãs pequenos. */
 .walk-organizer .walk-event-state{display:inline-block;margin-left:8px;font-weight:800;color:#a1392c;white-space:nowrap}
 
@@ -1923,3 +1881,143 @@ body.organizers-mode .org-page{display:block;padding-bottom:58px}
 
 .footer .weather-credit{font-size:10px;line-height:1.4;color:#c4d3c1}
 .footer .weather-credit a{color:#f1d7ad;text-decoration:underline}
+
+/* v100 — leitura mais confortável e alvos maiores, sem ampliar a página. */
+body{font-size:var(--ui-body)}
+.hero .hero-copy{align-items:center;min-height:var(--ui-tap)}
+.hero .hero-copy .brand-hero{align-self:center;font-size:clamp(1.75rem,4vw,2.25rem)}
+.hero .hero-copy .hero-help{
+ align-self:center;min-height:var(--ui-tap);white-space:normal;
+}
+.main{padding-bottom:2.5rem}
+
+/* As duas faixas mantêm o mesmo alinhamento e deslocação independente. */
+.results .v51-quick-filters.v64-quick-filters{gap:7px;margin-bottom:9px}
+.results .v51-quick-filters.v64-quick-filters .v75-distance-group,
+.results .v51-quick-filters.v64-quick-filters .v75-weekend-group{
+ grid-template-columns:5.25rem minmax(0,1fr);max-width:34rem;
+}
+.results .v51-quick-filters.v64-quick-filters .v83-label,
+.results .v51-quick-filters.v64-quick-filters .v83-scroll-shell,
+.results .v51-quick-filters.v64-quick-filters .v83-strip,
+.results .v51-quick-filters.v64-quick-filters .v83-strip > button,
+.results .v51-quick-filters.v64-quick-filters .v83-arrow{
+ height:var(--ui-tap);min-height:var(--ui-tap);
+}
+.results .v51-quick-filters.v64-quick-filters .v83-label,
+.results .v51-quick-filters.v64-quick-filters .v83-strip > button{
+ font-size:var(--ui-caption);
+}
+.results .v51-quick-filters.v64-quick-filters .v83-strip{
+ width:calc(100% - var(--ui-tap));scroll-padding-inline:var(--ui-tap) 0;
+}
+.results .v51-quick-filters.v64-quick-filters .v83-strip > button{
+ flex-basis:clamp(4.5rem,calc((100% - 10px)/3.3),7.25rem);
+ width:auto;max-width:none;padding-inline:5px;
+}
+.results .v51-quick-filters.v64-quick-filters .v75-distance-group button.v83-arrow,
+.results .v51-quick-filters.v64-quick-filters .v75-weekend-group button.v83-arrow{
+ flex-basis:var(--ui-tap);width:var(--ui-tap);min-width:var(--ui-tap);max-width:var(--ui-tap);
+}
+/* Reservar os dois lados sempre que a seta de recuo existe, sem a sobrepor. */
+.results .v51-quick-filters.v64-quick-filters .v83-scroll-shell:has(.v83-arrow-prev:not([hidden])) .v83-strip{
+ margin-left:var(--ui-tap);width:calc(100% - 2*var(--ui-tap));
+}
+.results .v51-quick-filters.v64-quick-filters .v83-scroll-shell:has(.v83-arrow-next[hidden]) .v83-strip{
+ width:100%;
+}
+.results .v51-quick-filters.v64-quick-filters .v83-scroll-shell:has(.v83-arrow-prev:not([hidden])):has(.v83-arrow-next[hidden]) .v83-strip{
+ width:calc(100% - var(--ui-tap));
+}
+
+.results .content-head.v65-toolbar{padding:7px;margin-bottom:10px}
+.results .v65-toolbar .toolbar-filter.v64-filter,
+.results .v65-toolbar .toolbar-sort.v65-sort{
+ height:var(--ui-tap);min-height:var(--ui-tap);
+}
+.results .v65-toolbar .toolbar-filter.v64-filter,
+.results .v65-toolbar .v65-sort .v64-sort-label,
+.results .v65-toolbar .toolbar-sort.v65-sort select,
+.results .v65-toolbar .toolbar-sort.v65-sort select option,
+.results .v65-toolbar .v64-view-switch button{font-size:var(--ui-small)}
+.results .v65-toolbar .toolbar-sort.v65-sort{height:calc(var(--ui-tap) + 2px)}
+.results .v65-toolbar .toolbar-sort.v65-sort select{height:100%}
+.results .v65-toolbar .v64-view-switch button{min-height:var(--ui-tap);padding-block:5px}
+.results .v65-toolbar .v64-view-switch button svg{width:17px;height:17px}
+.field label,.field-label,.filter-grid .dual-values{font-size:var(--ui-small)}
+.filter-grid .control,.filters .reset,.intro-guide button,
+.v67-travel-box .v67-value-button,.v67-car-panel .v67-edit-value,
+.v67-travel-box .travel-input,.v67-travel-box .v67-save,
+.v67-travel-box .v67-cancel,.v67-help>button{min-height:var(--ui-tap)}
+.v67-travel-box .travel-input,.v67-travel-box .v67-save,.v67-travel-box .v67-cancel{
+ font-size:var(--ui-body);
+}
+.v67-travel-box .v67-travel-label{font-size:var(--ui-caption)}
+.v67-travel-box .v67-value-button strong{font-size:var(--ui-small)}
+
+.walk-row.v51-card.v56-card .walk-date strong{font-size:1.75rem}
+.walk-row.v51-card.v56-card .walk-date span,
+.walk-row.v51-card.v56-card .walk-date small{font-size:var(--ui-caption);letter-spacing:0}
+.walk-row.v51-card.v56-card .walk-main h3{font-size:var(--ui-card-title)}
+.walk-row.v51-card.v56-card .walk-card-details p{
+ font-size:var(--ui-small);line-height:1.4;
+}
+.walk-row.v51-card.v56-card .walk-card-details .walk-caption{font-size:inherit}
+.walk-row.v51-card.v56-card .walk-metrics b{font-size:var(--ui-metric)}
+.walk-row.v51-card.v56-card .walk-metrics>span{min-height:2.6rem}
+.walk-row.v51-card.v56-card .v74-trip-line,
+.walk-row.v51-card.v56-card .v74-trip-route strong,
+.walk-row.v51-card.v56-card .v86-weather,
+.walk-row.v51-card.v56-card .v53-trip-empty{font-size:var(--ui-small)}
+.walk-row.v51-card.v56-card .v74-toll-note,
+.walk-row.v51-card.v56-card .v74-trip-total small{font-size:var(--ui-caption)}
+.walk-row.v51-card.v56-card .v86-weather[href],
+.walk-row.v51-card.v56-card .v53-trip .walk-trip-ctrl button{
+ min-height:var(--ui-tap);height:auto;padding-inline:8px;
+}
+.walk-row.v51-card.v56-card .v53-trip .walk-trip-ctrl button{font-size:var(--ui-small)}
+.walk-row.v51-card.v56-card .walk-actions .walk-icon-btn{
+ width:var(--ui-tap);min-width:var(--ui-tap);height:var(--ui-tap);min-height:var(--ui-tap);
+}
+.walk-row.v51-card.v56-card .walk-actions .walk-icon-btn svg{width:19px;height:19px}
+.active-chips .pill,.count,.map-topline p,.map-topline>span,.map-legend,
+.map-side-item small,.map-side-item span,.geo-tip,.footer .weather-credit{
+ font-size:var(--ui-caption);
+}
+.map-tools button,.geo-layer button,.map-side-item strong,.geo-popup,
+.popup-actions button,.popup-actions a,.footer .shell,.day-head,.calendar-grid .mini-event,
+.calendar-grid .mini-more{font-size:var(--ui-small)}
+.map-tools button,.geo-layer button,.geo-control button,
+.calendar-grid .mini-event,.calendar-grid .mini-more,.calendar-grid .day-number{
+ min-height:var(--ui-tap);
+}
+.geo-control button{min-width:var(--ui-tap)}
+.geo-popup h3,.map-topline strong,.calendar-grid .day-number{font-size:var(--ui-body)}
+.org-card-copy h3{font-size:var(--ui-body)}
+.org-card-copy small,.org-helper,.org-bottom-note,.org-page-stats{font-size:var(--ui-small)}
+
+@media(max-width:540px){
+ .results .v51-quick-filters.v64-quick-filters .v75-distance-group,
+ .results .v51-quick-filters.v64-quick-filters .v75-weekend-group{grid-template-columns:4.65rem minmax(0,1fr)}
+ .results .v65-toolbar .toolbar-filter.v64-filter{width:var(--ui-tap)}
+ .results .v65-toolbar .v64-view-switch button[data-view="map"]{
+  flex:0 0 var(--ui-tap);min-width:var(--ui-tap);
+ }
+ .results .v65-toolbar .v64-view-switch button:not([data-view="map"]) svg{display:none}
+ .walk-row.v51-card.v56-card .walk-main h3{font-size:1.1875rem}
+ .walk-row.v51-card.v56-card .v74-trip-piece{white-space:normal;flex-wrap:wrap}
+ .map-tools{flex-wrap:wrap}
+ .calendar-grid .mini-event,.calendar-grid .mini-more,.day-head{font-size:var(--ui-caption)}
+}
+@media(max-width:365px){
+ .results .v65-toolbar .switches.v65-controls{display:grid;grid-template-columns:minmax(0,1fr)}
+ .results .v65-toolbar .v65-tool-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .results .v65-toolbar .toolbar-filter.v64-filter{width:auto;padding-inline:6px}
+ .results .v65-toolbar .v64-filter .v65-filter-label{display:inline}
+ .results .v65-toolbar .view-switch.v64-view-switch{width:100%;margin-left:0}
+ .results .v65-toolbar .v64-view-switch button[data-view="map"]{
+  flex:1 1 auto;min-width:0;
+ }
+ .results .v65-toolbar .v64-view-switch button[data-view="map"] span{display:inline}
+ .walk-row.v51-card.v56-card .walk-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
