@@ -58,8 +58,8 @@ assert.equal(Weather.startLocality('Junto à Câmara Municipal,Rua 1º de Maio, 
 assert.equal(Weather.startLocality('Parque Desportivo Municipal de Mafra'),'Mafra');
 assert.equal(Weather.startLocality('Em Loriga junto ao Restaurante Vicente'),'Loriga');
 assert.equal(Weather.startLocality('Terminal Rodoviário do Oriente'),'');
-const catalog=JSON.parse(fs.readFileSync(path.join(__dirname,'../eventos.json'),'utf8')).events;
-const valinhas=catalog.find(x=>x.id==='web-5b4218700508ce0')||{
+// Cenário fixo: o catálogo diário pode reutilizar o ID numa edição posterior.
+const valinhas={
  id:'web-5b4218700508ce0',date:'2026-11-14',title:'Além do Trilho',
  url:'https://maistrilhos.pt/caminhadas/alem-do-trilho',
  start:'Parque de lazer de Valinhas',town:'Por confirmar'};

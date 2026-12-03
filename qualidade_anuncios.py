@@ -57,6 +57,40 @@ def is_multiday_program(event: dict) -> bool:
     return (host, path) in VERIFIED_MULTIDAY_URLS
 
 
+# Sinais do programa, não uma simples menção a uma parede de escalada.
+CLIMBING_ACTIVITY = re.compile(
+    r"^\s*(?:escalada|boulder)\b|"
+    r"\b(?:sa[ií]das?|sess(?:[aã]o|[oõ]es)|encontros?|cursos?|"
+    r"(?:fim|fins)\s+de\s+semana(?:\s+prolongad[oa]s?)?|"
+    r"dias?|viagens?|inicia[cç][aã]o|provas?)\s+(?:de|[àa])\s+escalada\b|"
+    r"(?:[–—:|]|\s-\s)\s*escalada\b",
+    re.I,
+)
+WALKING_PROGRAM = re.compile(
+    r"\b(?:caminhadas?|trekk?ing|(?:percurso|passeio|rota)s?\s+pedestres?)\b",
+    re.I,
+)
+VERIFIED_CLIMBING_URLS = frozenset({
+    ('clubearlivre.org', '/produto/el-chorro-gdae'),
+})
+
+
+def is_climbing_only(event: dict) -> bool:
+    """Excluir anúncios explicitamente de escalada; preservar programas mistos."""
+    try:
+        parsed = urlsplit(str(event.get('url') or ''))
+        host = (parsed.hostname or '').casefold().removeprefix('www.')
+        if (host, parsed.path.rstrip('/').casefold()) in VERIFIED_CLIMBING_URLS:
+            return True
+    except ValueError:
+        pass
+    title = str(event.get('title') or '')
+    description = str(event.get('description') or '')
+    if WALKING_PROGRAM.search(title) or WALKING_PROGRAM.search(description):
+        return False
+    return bool(CLIMBING_ACTIVITY.search(title) or CLIMBING_ACTIVITY.search(description))
+
+
 # Certos cartões de organizadores dão o nível, a data e os quilómetros como
 # título, apesar de existir um H1 correcto na ficha individual.
 GENERIC_TITLE = re.compile(
