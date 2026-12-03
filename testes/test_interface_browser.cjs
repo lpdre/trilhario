@@ -13,6 +13,13 @@ const row=card.eventRow({id:'t',date:'2026-11-01',title:'Trilho das Faias',organ
 assert.ok(row.includes('Trilho das Faias'));
 assert.ok(row.includes('Dificuldade:'));
 assert.ok(row.includes('Distância'),'os trilhos de um dia mantêm as métricas');
+assert.ok(!row.includes('walk-open'),'sem ligação oficial não há botão vazio');
+card.safeExternalUrl=url=>typeof url==='string'&&url.startsWith('https://')?url:'';
+const linked=card.eventRow({id:'link',date:'2026-11-01',title:'Trilho das Faias',
+ url:'https://example.test/agenda/faias',organizer:'X',start:'Arouca'});
+assert.match(linked,/class="walk-open" href="https:\/\/example\.test\/agenda\/faias"/);
+assert.match(linked,/aria-label="Ver anúncio: Trilho das Faias"/);
+
 const multiday=card.eventRow({id:'multi',date:'2026-11-06',endDate:'2026-11-08',multiDay:true,
  title:'Travessia da Serra',organizer:'X',start:'Manteigas',time:'20:00',
  duration:7,km:16,gain:700,price:120,difficulty:4});
