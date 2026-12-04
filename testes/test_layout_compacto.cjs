@@ -20,5 +20,9 @@ assert.match(redesign,/toolbar-sort\.v65-sort select\{\s*position:static;inset:a
 assert.match(html,/<h1 id="agendaTitle">Agenda de caminhadas<\/h1>/);
 assert.match(html,/id="journeyTitle"/);
 assert.match(html,/id="agendaResultCount" role="status"/);
-assert.match(html,/trilhario\.css\?v=101/);
+assert.match(html,/trilhario\.css\?v=102/);
+const photoLayout=css.slice(css.lastIndexOf('/* v102'));
+assert.match(photoLayout,/grid-template-areas:"photo" "title" "details"/);
+assert.match(photoLayout,/grid-template-areas:"title photo" "details photo"/);
+assert.match(photoLayout,/#filterPanel\{grid-column:1/);
 console.log('OK: layout adaptável, ordenação legível no telemóvel e organização da agenda');
