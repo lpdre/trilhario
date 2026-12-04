@@ -110,6 +110,18 @@ class CatalogoUnico(unittest.TestCase):
         out, _, _ = integrate([existing], registry(extra), today=date(2026, 10, 23))
         self.assertEqual(len(out), 1)
 
+    def test_exclusao_de_edicao_substituida_preserva_as_outras_saidas(self):
+        actual = load_registry()
+        row = actual['excluded_events'][0]
+        obsolete = event(row['id'], date_=row['date'], url=row['url'].rstrip('/'), org=row['organizer'])
+        corrected = dict(obsolete, id='web-e343797036bfa97', date='2026-12-05')
+        distinct = dict(obsolete, id='evento-distinto')
+        out, corrections, _ = integrate([obsolete, corrected, distinct], actual, today=date(2026, 12, 4))
+        self.assertEqual(out, [corrected, distinct])
+        slug = row['url'].rstrip('/').split('/')[-1]
+        fields = corrections[(row['organizer'], slug, corrected['date'])]
+        self.assertEqual((fields['km'], fields['gain'], fields['start']), (11, 500, 'Pitões das Júnias'))
+
     def test_diferentes_datas_nao_se_fundem(self):
         out, _, _ = integrate([event(date_='2026-11-15')], registry(), today=date(2026, 10, 23))
         self.assertEqual(len(out), 2)

@@ -3,6 +3,20 @@
   "purpose": "Correcções manuais verificadas e anúncios oficiais não recuperados pela recolha. Nunca substituir uma ficha recolhida pela fonte oficial.",
   "corrections": [
     {
+      "organizer": "RB Hiking & Trekking",
+      "slug": "trekking-a-fonte-fria-e-gralheiras-serra-do-geres-6-de-dezembro",
+      "date": "2026-12-05",
+      "verified_at": "2026-12-04",
+      "source": "anuncio_oficial",
+      "fields": {
+        "km": 11,
+        "gain": 500,
+        "start": "Pitões das Júnias",
+        "town": "Pitões das Júnias",
+        "endTime": "17:00"
+      }
+    },
+    {
       "organizer": "Caminhando.pt",
       "slug": "caminhando-nas-maravilhas-da-arrabida",
       "date": "2026-10-31",
@@ -346,6 +360,16 @@
         "km": 40,
         "gain": 1580
       }
+    }
+  ],
+  "excluded_events": [
+    {
+      "id": "web-e25ff76804d87ac",
+      "organizer": "RB Hiking & Trekking",
+      "date": "2026-12-06",
+      "url": "https://barbosa-trekking.pt/trekking-a-fonte-fria-e-gralheiras-serra-do-geres-6-de-dezembro/",
+      "verified_at": "2026-12-04",
+      "reason": "A ficha oficial e o calendário confirmam apenas a edição de 5 de Dezembro."
     }
   ],
   "fallback_events": [

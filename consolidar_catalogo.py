@@ -63,6 +63,10 @@ def event_match(item, existing):
         'trilhodasbruxas'))
 
 
+def exclusion_key(item):
+    return (item.get('id'), item.get('organizer'), item.get('date'), url_key(item.get('url')))
+
+
 def load_registry(path=EXCEPTIONS_PATH):
     data = json.loads(Path(path).read_text(encoding='utf-8'))
     if not isinstance(data, dict) or data.get('schema') != 1:
@@ -71,6 +75,13 @@ def load_registry(path=EXCEPTIONS_PATH):
     fallback = data.get('fallback_events')
     if not isinstance(corrections, list) or not isinstance(fallback, list):
         raise ValueError('Correcções e eventos têm de ser listas')
+    excluded = data.get('excluded_events', [])
+    if not isinstance(excluded, list):
+        raise ValueError('Exclusões têm de ser uma lista')
+    for row in excluded:
+        if (not isinstance(row, dict) or not all(exclusion_key(row))
+                or not row.get('verified_at') or not row.get('reason')):
+            raise ValueError('Exclusão sem identidade ou proveniência')
     for row in corrections:
         if (not isinstance(row, dict) or not isinstance(row.get('fields'), dict)
                 or not all(row.get(k) for k in ('organizer', 'date', 'slug', 'verified_at'))):
@@ -98,7 +109,8 @@ def load_registry(path=EXCEPTIONS_PATH):
 
 def integrate(events, registry, today=None):
     today = today or date.today()
-    output = list(events)
+    excluded = {exclusion_key(row) for row in registry.get('excluded_events', [])}
+    output = [event for event in events if exclusion_key(event) not in excluded]
     corrections = {}
     for row in registry['corrections']:
         key = (row['organizer'], row['slug'], row['date'])
@@ -110,6 +122,8 @@ def integrate(events, registry, today=None):
     expired = 0
     for row in registry['fallback_events']:
         event = row['event']
+        if exclusion_key(event) in excluded:
+            continue
         if date.fromisoformat(row['expires_on']) < today:
             expired += 1
             continue
