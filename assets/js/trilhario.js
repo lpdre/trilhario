@@ -482,23 +482,6 @@ function googleMapsDeparture(x,spot){
 }
 const TRILHARIO_DELETE_ICON='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18m-2 0-1 15H6L5 6m3 0V4h8v2m-6 4v7m4-7v7"/></svg>';
 // A agenda tem prioridade; abrir a ajuda apenas quando for pedida.
-let introHelpVisible=false;
-function syncIntroHelp(){
- const guide=$('introGuide'),trigger=$('introHelpOpen');
- guide.hidden=!introHelpVisible;
- trigger.setAttribute('aria-expanded',String(introHelpVisible));
-}
-function initIntroHelp(){
- $('introHelpOpen').addEventListener('click',()=>{
-  introHelpVisible=!introHelpVisible;syncIntroHelp();
-  if(introHelpVisible)$('introGuide').scrollIntoView({behavior:'smooth',block:'nearest'});
- });
- $('introHelpClose').addEventListener('click',()=>{
-  introHelpVisible=false;
-  syncIntroHelp();$('introHelpOpen').focus({preventScroll:true});
- });
- syncIntroHelp();
-}
 function eventPhotoUrl(e){
  const val=e&&e.image;
  if(typeof val!=='string'||!/^https:\/\/[^/]+/i.test(val))return '';
@@ -1830,7 +1813,6 @@ $('originCancel').addEventListener('click',cancelTripOrigin);
 $('travelSort').addEventListener('change',()=>{updateSortLabel();render();});
 window.addEventListener('storage',e=>{if(e.key===TRAVEL_ROUTES_KEY){travelRoutes=storage(TRAVEL_ROUTES_KEY,{});render()}if(e.key===TRAVEL_PREF_KEY){travelPrefs=storage(TRAVEL_PREF_KEY,travelPrefs);updateTravelHeader();render()}if(e.key==='trilhario_custom_v1'){custom=storage('trilhario_custom_v1',[]);populateOrganizers();render()}});
 
-initIntroHelp();
 renderSourcesDirectory();
 $('orgPageSearch').addEventListener('input',renderOrganizersPage);
 populateOrganizers();
