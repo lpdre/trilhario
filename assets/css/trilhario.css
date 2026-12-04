@@ -2350,3 +2350,13 @@ body{font-family:var(--sans);color:var(--ink);font-size:16px;background:var(--pa
 @media(min-width:950px){
  .walk-row.v51-card.v56-card .walk-main .walk-photo{height:clamp(145px,15vw,170px);min-height:0}
 }
+
+/* v103: só o nome no cabeçalho; o guia mantém-se no rodapé. */
+.hero .hero-inner{padding-block:2px}
+.hero .hero-copy{min-height:var(--ui-tap)}
+.hero .hero-copy .brand-hero{margin:0;min-height:var(--ui-tap)}
+.hero .hero-copy .brand-hero::before{content:none}
+.footer-guide-shell{margin-block:14px}
+.footer-guide-shell .footer-guide{margin:0;padding:0 12px}
+.footer-guide summary{display:list-item;padding:12px 0;font-weight:650;cursor:pointer}
+.footer-guide[open]{padding-bottom:12px}
