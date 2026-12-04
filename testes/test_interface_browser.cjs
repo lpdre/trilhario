@@ -17,8 +17,14 @@ assert.ok(!row.includes('walk-open'),'sem ligação oficial não há botão vazi
 card.safeExternalUrl=url=>typeof url==='string'&&url.startsWith('https://')?url:'';
 const linked=card.eventRow({id:'link',date:'2026-11-01',title:'Trilho das Faias',
  url:'https://example.test/agenda/faias',organizer:'X',start:'Arouca'});
-assert.match(linked,/class="walk-open" href="https:\/\/example\.test\/agenda\/faias"/);
-assert.match(linked,/aria-label="Ver anúncio: Trilho das Faias"/);
+assert.match(linked,/class="walk-title-link" href="https:\/\/example\.test\/agenda\/faias"/);
+assert.doesNotMatch(linked,/walk-open|Ver anúncio/,'o título é a única ligação ao anúncio oficial');
+const grouping={calendarDateLabel:d=>d,esc:String,eventRow:e=>`<article>${e.id}</article>`};
+vm.runInNewContext(section('function listRows(', 'function renderProgressiveList('),grouping);
+const grouped=[{id:'a',date:'2026-12-05'},{id:'b',date:'2026-12-05'},{id:'c',date:'2026-12-06'}];
+assert.match(grouping.listRows(grouped,0,1,'date'),/photo-day">2026-12-05/);
+assert.equal(grouping.listRows(grouped,1,3,'date'),'<article>b</article><h2 class="photo-day">2026-12-06</h2><article>c</article>');
+assert.doesNotMatch(grouping.listRows(grouped,0,3,'total'),/photo-day/);
 
 const multiday=card.eventRow({id:'multi',date:'2026-11-06',endDate:'2026-11-08',multiDay:true,
  title:'Travessia da Serra',organizer:'X',start:'Manteigas',time:'20:00',

@@ -578,7 +578,6 @@ function eventRow(x){
    ${multi?'':`<p class="v51-difficulty"><span class="walk-caption">Dificuldade:</span> <strong>${esc(names[x.difficulty]||'Por indicar')}</strong></p>`}
    </div>
    ${photoUrl?`<img class="walk-photo" src="${esc(photoUrl)}" alt="Imagem ilustrativa publicada pelo organizador para ${esc(x.title)}" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="strict-origin-when-cross-origin" width="94" height="94" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'v51-no-photo',textContent:'↗'}))">`:'<div class="v51-no-photo" aria-hidden="true">↗</div>'}
-   ${eventUrl?`<a class="walk-open" href="${esc(eventUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Ver anúncio: ${esc(legibleEventTitle(x))}">Ver anúncio <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>`:''}
   </div>
   ${multi?'':`<div class="walk-metrics">
    <span><small>Distância</small><b>${distance}</b></span>
@@ -722,6 +721,15 @@ function changeDual(prefix,which,value){
 const LIST_INITIAL=30,LIST_INCREMENT=30;
 let listLimit=LIST_INITIAL,listSignature='',listWalks=[],listMoreObserver=null;
 function stopListObserver(){if(listMoreObserver){listMoreObserver.disconnect();listMoreObserver=null;}}
+function listRows(events,start,end,sort){
+ const grouped=sort==='date';
+ return events.slice(start,end).map((event,index)=>{
+  const previous=events[start+index-1];
+  const heading=grouped&&previous?.date!==event.date?
+   `<h2 class="photo-day">${esc(calendarDateLabel(event.date))}</h2>`:'';
+  return heading+eventRow(event);
+ }).join('');
+}
 function renderProgressiveList(events){
  const stableSignature=JSON.stringify([state.day,state.weekend,state.organizer,state.kmMin,state.kmMax,
    state.gainMin,state.gainMax,$('travelSort')?.value||'date',
@@ -731,7 +739,7 @@ function renderProgressiveList(events){
  stopListObserver();
  if(!events.length){$('listView').innerHTML='<div class="empty"><h3>Sem caminhadas para estes filtros</h3><p>Altera os filtros de distância, desnível ou organizador.</p><button data-ui-action="resetFilters">Limpar filtros</button></div>';return;}
  listLimit=Math.min(listLimit,events.length);
- $('listView').innerHTML=events.slice(0,listLimit).map(eventRow).join('')+
+ $('listView').innerHTML=listRows(events,0,listLimit,$('travelSort')?.value||'date')+
   (listLimit<events.length?listMoreHtml(events.length):'');
  observeListMore();
  announceCardsUpdated();
@@ -757,7 +765,7 @@ function loadMoreWalks(){
  const old=listLimit,next=Math.min(old+LIST_INCREMENT,listWalks.length);
  const sentinel=$('listMoreSentinel');
  stopListObserver();
- sentinel.insertAdjacentHTML('beforebegin',listWalks.slice(old,next).map(eventRow).join(''));
+ sentinel.insertAdjacentHTML('beforebegin',listRows(listWalks,old,next,$('travelSort')?.value||'date'));
  listLimit=next;
  if(listLimit>=listWalks.length)sentinel.remove();
  else {sentinel.querySelector('small').textContent=`A mostrar ${listLimit} de ${listWalks.length} caminhadas`;observeListMore();}
@@ -922,7 +930,12 @@ $('organizer').addEventListener('change',e=>{state.organizer=e.target.value;rend
  $(prefix+'Max').addEventListener('input',e=>changeDual(prefix,'Max',e.target.value));
 });
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{state.view=b.dataset.view;render()}));$('resetBtn').addEventListener('click',resetFilters);
-$('filterToggleBtn').addEventListener('click',()=>{const panel=$('filterPanel');panel.hidden=!panel.hidden;$('filterToggleBtn').setAttribute('aria-expanded',String(!panel.hidden));});
+function setFiltersOpen(open){
+ $('filterPanel').hidden=!open;
+ $('filterToggleBtn').setAttribute('aria-expanded',String(open));
+}
+setFiltersOpen(window.matchMedia?.('(min-width:950px)').matches||false);
+$('filterToggleBtn').addEventListener('click',()=>setFiltersOpen($('filterPanel').hidden));
 
 // v22: pedidos progressivos, uma rota de cada vez, limitados ao bloco visível.
 // OSM/Nominatim/OSRM são serviços experimentais sujeitos a limites de utilização.
