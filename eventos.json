@@ -342,13 +342,13 @@
       "date": "2026-12-05",
       "organizer": "RB Hiking & Trekking",
       "url": "https://barbosa-trekking.pt/trekking-a-fonte-fria-e-gralheiras-serra-do-geres-6-de-dezembro",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
+      "town": "Pitões das Júnias",
+      "start": "Pitões das Júnias",
       "region": "",
       "area": "",
       "time": "08:30",
-      "km": 11.0,
-      "gain": null,
+      "km": 11,
+      "gain": 500,
       "duration": null,
       "price": 30.0,
       "difficulty": null,
@@ -359,7 +359,8 @@
       "source_name": "RB Hiking & Trekking",
       "last_confirmed_at": "2026-12-04T14:47:09+00:00",
       "image": "https://barbosa-trekking.pt/wp-content/uploads/2021/12/Fonte_Fria_Gralheiras_5_DEZ_26-009799.jpg",
-      "image_checked_at": "2026-11-22"
+      "image_checked_at": "2026-11-22",
+      "endTime": "17:00"
     },
     {
       "id": "web-14ff6c7f5f27372",
@@ -939,31 +940,6 @@
       "alias_ids": [
         "web-cdd8338cb17ddb6"
       ]
-    },
-    {
-      "id": "web-e25ff76804d87ac",
-      "title": "Trekking à Fonte Fria e Gralheiras (Serra do Gerês, 6 de Dezembro)",
-      "date": "2026-12-06",
-      "organizer": "RB Hiking & Trekking",
-      "url": "https://barbosa-trekking.pt/trekking-a-fonte-fria-e-gralheiras-serra-do-geres-6-de-dezembro",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
-      "region": "",
-      "area": "",
-      "time": "08:30",
-      "km": 17.0,
-      "gain": null,
-      "duration": null,
-      "price": 30.0,
-      "difficulty": null,
-      "description": "Consultar informações e inscrições junto do organizador.",
-      "tag": "Caminhada",
-      "date_verified": "official_detail",
-      "last_seen_at": "2026-11-08",
-      "source_name": "RB Hiking & Trekking",
-      "last_confirmed_at": "2026-11-08T13:17:59+00:00",
-      "image_checked_at": "2026-11-22",
-      "image": "https://barbosa-trekking.pt/wp-content/uploads/2021/12/Fonte_Fria_Gralheiras_5_DEZ_26-009799.jpg"
     },
     {
       "id": "web-900beaa9bc0950f",
