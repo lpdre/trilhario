@@ -4,6 +4,44 @@
   "corrections": [
     {
       "organizer": "RB Hiking & Trekking",
+      "slug": "caminhada-ao-iteiro-dovos-serra-do-geres-29-de-novembro",
+      "date": "2026-12-12",
+      "verified_at": "2026-12-05",
+      "source": "https://barbosa-trekking.pt/caminhada-ao-iteiro-dovos-serra-do-geres-dezembro/",
+      "fields": {
+        "town": "Serra do Gerês",
+        "start": "Estacionamento do Arado",
+        "gain": 900
+      }
+    },
+    {
+      "organizer": "RB Hiking & Trekking",
+      "slug": "caminhada-ao-iteiro-dovos-serra-do-geres-dezembro",
+      "date": "2026-12-12",
+      "verified_at": "2026-12-05",
+      "source": "https://barbosa-trekking.pt/caminhada-ao-iteiro-dovos-serra-do-geres-dezembro/",
+      "fields": {
+        "town": "Serra do Gerês",
+        "start": "Estacionamento do Arado",
+        "gain": 900
+      }
+    },
+    {
+      "organizer": "RB Hiking & Trekking",
+      "slug": "trekking-a-mina-das-sombras-serra-do-xures-dezembro-26",
+      "date": "2026-12-26",
+      "verified_at": "2026-12-05",
+      "source": "https://barbosa-trekking.pt/trekking-a-mina-das-sombras-serra-do-xures-dezembro-26/",
+      "fields": {
+        "town": "Portela do Homem",
+        "start": "Parque de estacionamento da fronteira de Portela do Homem",
+        "lat": 41.80855556,
+        "lon": -8.13108333,
+        "gpsFromAnnouncement": true
+      }
+    },
+    {
+      "organizer": "RB Hiking & Trekking",
       "slug": "trekking-a-fonte-fria-e-gralheiras-serra-do-geres-6-de-dezembro",
       "date": "2026-12-05",
       "verified_at": "2026-12-04",

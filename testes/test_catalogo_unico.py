@@ -29,6 +29,23 @@ class CatalogoUnico(unittest.TestCase):
         self.assertEqual(len(real['fallback_events']), 4)
         self.assertTrue(all('verified_at' in row for row in real['corrections']))
 
+    def test_encontros_rb_de_dezembro_com_url_actual_ou_antigo(self):
+        actual = load_registry()
+        _, corrections, _ = integrate([], actual, today=date(2026, 12, 5))
+        org = 'RB Hiking & Trekking'
+        for slug in ('caminhada-ao-iteiro-dovos-serra-do-geres-29-de-novembro',
+                     'caminhada-ao-iteiro-dovos-serra-do-geres-dezembro'):
+            with self.subTest(slug=slug):
+                fields = corrections[(org, slug, '2026-12-12')]
+                self.assertEqual(fields['start'], 'Estacionamento do Arado')
+                self.assertEqual(fields['gain'], 900)
+                self.assertNotIn((org, slug, '2026-11-29'), corrections)
+        mina = corrections[(org, 'trekking-a-mina-das-sombras-serra-do-xures-dezembro-26', '2026-12-26')]
+        self.assertIn('fronteira de Portela do Homem', mina['start'])
+        self.assertAlmostEqual(mina['lat'], 41.80855556)
+        self.assertAlmostEqual(mina['lon'], -8.13108333)
+        self.assertTrue(mina['gpsFromAnnouncement'])
+
     def test_erro_se_registo_ausente(self):
         with self.assertRaises(FileNotFoundError):
             load_registry(ROOT / 'excepcoes_nao_existe.json')
