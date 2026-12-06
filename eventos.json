@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T15:37:07+00:00",
+  "updated_at": "2026-12-06T15:38:18+00:00",
   "sources_health": {
     "Amigos da Montanha": {
       "state": "erro_parcial",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 3,
       "http_errors": 2,
       "network_errors": 0,
@@ -17,7 +17,7 @@
       "state": "sem_anuncios_reconhecidos",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 0,
@@ -28,7 +28,7 @@
       "state": "sem_anuncios_reconhecidos",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 0,
@@ -37,21 +37,21 @@
     },
     "CAAL — Clube de Actividades de Ar Livre": {
       "state": "recolha_parcial",
-      "count": 5,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 8,
+      "count": 4,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 7,
       "http_errors": 1,
       "network_errors": 0,
-      "pages_read": 7,
+      "pages_read": 6,
       "pages_unreadable": 1,
       "last_http_error": 404
     },
     "Caminhadas Smile": {
       "state": "com_eventos",
       "count": 10,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 34,
       "http_errors": 0,
       "network_errors": 0,
@@ -60,20 +60,20 @@
     },
     "Caminhando.pt": {
       "state": "com_eventos",
-      "count": 37,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 39,
+      "count": 33,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 35,
       "http_errors": 0,
       "network_errors": 0,
-      "pages_read": 39,
+      "pages_read": 35,
       "pages_unreadable": 0
     },
     "Clube de Montanhismo da Guarda": {
       "state": "com_eventos",
       "count": 2,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 3,
       "http_errors": 0,
       "network_errors": 0,
@@ -81,10 +81,10 @@
       "pages_unreadable": 0
     },
     "DRenergies": {
-      "state": "com_eventos",
-      "count": 1,
+      "state": "sem_anuncios_reconhecidos",
+      "count": 0,
       "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 0,
@@ -95,7 +95,7 @@
       "state": "nao_verificada",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 0,
       "http_errors": 0,
       "network_errors": 0,
@@ -104,32 +104,32 @@
     },
     "GreenTrekker": {
       "state": "recolha_parcial",
-      "count": 73,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 78,
+      "count": 74,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 77,
       "http_errors": 2,
-      "network_errors": 2,
-      "pages_read": 74,
-      "pages_unreadable": 4,
+      "network_errors": 0,
+      "pages_read": 75,
+      "pages_unreadable": 2,
       "last_http_error": 404
     },
     "Hike Land": {
       "state": "com_eventos",
-      "count": 51,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 54,
+      "count": 47,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 50,
       "http_errors": 0,
       "network_errors": 0,
-      "pages_read": 54,
+      "pages_read": 50,
       "pages_unreadable": 0
     },
     "Hiking Around Adventures": {
       "state": "com_eventos",
-      "count": 16,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "count": 15,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 34,
       "http_errors": 0,
       "network_errors": 0,
@@ -138,31 +138,31 @@
     },
     "Indoeu": {
       "state": "com_eventos",
-      "count": 3,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 4,
+      "count": 2,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 3,
       "http_errors": 0,
       "network_errors": 0,
-      "pages_read": 4,
+      "pages_read": 3,
       "pages_unreadable": 0
     },
     "Mais Trilhos": {
       "state": "com_eventos",
-      "count": 16,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 17,
+      "count": 15,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 16,
       "http_errors": 0,
       "network_errors": 0,
-      "pages_read": 17,
+      "pages_read": 16,
       "pages_unreadable": 0
     },
     "Montanhas Dentro": {
       "state": "sem_anuncios_reconhecidos",
       "count": 0,
       "last_success": "2026-11-12T15:07:56+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 7,
       "http_errors": 0,
       "network_errors": 0,
@@ -171,20 +171,20 @@
     },
     "Montanhas do Norte": {
       "state": "com_eventos",
-      "count": 6,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
-      "requests": 7,
+      "count": 4,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
+      "requests": 5,
       "http_errors": 0,
       "network_errors": 0,
-      "pages_read": 7,
+      "pages_read": 5,
       "pages_unreadable": 0
     },
     "NDesafios — Natureza e Desafios": {
       "state": "sem_anuncios_reconhecidos",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 0,
@@ -195,7 +195,7 @@
       "state": "erro_rede",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 1,
@@ -206,7 +206,7 @@
       "state": "sem_anuncios_reconhecidos",
       "count": 0,
       "last_success": null,
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 0,
@@ -215,9 +215,9 @@
     },
     "RB Hiking & Trekking": {
       "state": "com_eventos",
-      "count": 3,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "count": 2,
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 14,
       "http_errors": 0,
       "network_errors": 0,
@@ -228,7 +228,7 @@
       "state": "sem_anuncios_reconhecidos",
       "count": 0,
       "last_success": "2026-10-25T11:17:42+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 1,
       "http_errors": 0,
       "network_errors": 0,
@@ -238,8 +238,8 @@
     "Trekkin": {
       "state": "com_eventos",
       "count": 9,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 10,
       "http_errors": 0,
       "network_errors": 0,
@@ -249,8 +249,8 @@
     "Trekking Roots": {
       "state": "com_eventos",
       "count": 11,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 13,
       "http_errors": 0,
       "network_errors": 0,
@@ -260,8 +260,8 @@
     "Trilhos Nocturnos": {
       "state": "com_eventos",
       "count": 3,
-      "last_success": "2026-12-05T15:37:07+00:00",
-      "last_checked": "2026-12-05T15:37:07+00:00",
+      "last_success": "2026-12-06T15:38:18+00:00",
+      "last_checked": "2026-12-06T15:38:18+00:00",
       "requests": 4,
       "http_errors": 0,
       "network_errors": 0,
@@ -270,649 +270,6 @@
     }
   },
   "events": [
-    {
-      "id": "web-355efdd232c4a7f",
-      "title": "Destaque Caminhando no Douro Internacional",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-no-douro-internacional-2",
-      "town": "Por confirmar",
-      "start": "Terminal Rodoviário do Oriente",
-      "region": "",
-      "area": "",
-      "time": "06:30",
-      "km": null,
-      "gain": null,
-      "duration": 1.5,
-      "price": 350.0,
-      "difficulty": null,
-      "description": "Nesta proposta de atividade iremos percorrer algumas das mais belas paisagens do Parque Natural do Douro Internacional, em Trás-os-Montes, onde impera a tranquilidade e nos sentimos pequenos perante a natureza agreste e bela das arribas do Douro, sem esquecer ",
-      "tag": "Caminhada",
-      "endTime": "19:30",
-      "multiDay": true,
-      "endDate": "2026-12-08",
-      "status": "",
-      "status_checked_at": "2026-12-05",
-      "lat": 38.76750556,
-      "lon": -9.10195278,
-      "verified": true,
-      "last_seen_at": "2026-12-05",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://caminhando.pt/wp-content/uploads/2025/10/caminhando-picote-miradouro-fraga-puio-12.jpg",
-      "image_checked_at": "2026-11-22",
-      "gps_checked_at": "2026-10-31"
-    },
-    {
-      "id": "web-69375de3cef051f",
-      "title": "Destaque Caminhando nas cores de Outono do Canon del Sil",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-nas-cores-de-outono-do-canon-del-sil",
-      "town": "Por confirmar",
-      "start": "Terminal Rodoviário do Oriente",
-      "region": "",
-      "area": "",
-      "time": "07:00",
-      "km": null,
-      "gain": 250,
-      "duration": 1.5,
-      "price": 465.0,
-      "difficulty": null,
-      "description": "Nesta proposta de atividade iremos percorrer algumas das mais belas paisagens da Serra de Montemuro, percorrer alguns trilhos em Castro Daire, junto ao Rio Paiva e divertirmo-nos no mais genuíno e tradicional Carnaval de Portugal, o Carnaval de Lazarim! Tempo ",
-      "tag": "Caminhada",
-      "endTime": "19:30",
-      "multiDay": true,
-      "endDate": "2026-12-08",
-      "status": "",
-      "status_checked_at": "2026-12-05",
-      "lat": 38.76750556,
-      "lon": -9.10195278,
-      "verified": true,
-      "last_seen_at": "2026-12-05",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05",
-      "image": "https://caminhando.pt/wp-content/uploads/2026/06/caminhada-rio-mau-canon-del-sil-caminhando-05.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-e343797036bfa97",
-      "title": "Trekking à Fonte Fria e Gralheiras (Serra do Gerês, 5 de Dezembro)",
-      "date": "2026-12-05",
-      "organizer": "RB Hiking & Trekking",
-      "url": "https://barbosa-trekking.pt/trekking-a-fonte-fria-e-gralheiras-serra-do-geres-6-de-dezembro",
-      "town": "Pitões das Júnias",
-      "start": "Pitões das Júnias",
-      "region": "",
-      "area": "",
-      "time": "08:30",
-      "km": 11.0,
-      "gain": 500,
-      "duration": null,
-      "price": 30.0,
-      "difficulty": null,
-      "description": "Consultar informações e inscrições junto do organizador.",
-      "tag": "Caminhada",
-      "date_verified": "official_detail",
-      "last_seen_at": "2026-12-05",
-      "source_name": "RB Hiking & Trekking",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "endTime": "17:00",
-      "image": "https://barbosa-trekking.pt/wp-content/uploads/2021/12/Fonte_Fria_Gralheiras_5_DEZ_26-009799.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-14ff6c7f5f27372",
-      "title": "Pitões das Júnias",
-      "date": "2026-12-05",
-      "organizer": "Indoeu",
-      "url": "https://indoeu.pt/pitoesdasjunias",
-      "town": "Estacionamento da Escola Primária",
-      "start": "Estacionamento da Escola Primária",
-      "region": "",
-      "area": "",
-      "time": "08:45",
-      "km": 14.0,
-      "gain": 600,
-      "duration": 7.0,
-      "price": 15.0,
-      "difficulty": 3,
-      "description": "Pitões das Júnias Pitões das Júnias é uma pitoresca aldeia aninhada aos pés de imponentes fragas, rica em história e tradições que fazem dela uma das mais",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Indoeu",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://indoeu.pt/wp-content/uploads/elementor/thumbs/Pitoes_Capa_MA-rlrr2uc4fnd3mxrq7s9ec282wkzvrmz31euqhvdbfs.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-7b16c253f3ff8c4",
-      "title": "Serra da Estrela Geopark (2 dias)",
-      "date": "2026-12-05",
-      "organizer": "Hiking Around Adventures",
-      "url": "https://www.hikingaround.pt/informa-es-do-evento-e-registro/serra-da-estrela-geopark-2-dias",
-      "town": "Por confirmar",
-      "start": "Serra da Estrela, Estr. da Torre, 6215 Covilhã, Portugal",
-      "region": "",
-      "area": "",
-      "time": "09:00",
-      "km": 28.0,
-      "gain": null,
-      "duration": null,
-      "price": 150.0,
-      "difficulty": 4,
-      "description": "5 e 6 de Dezembro 09H00 28km Dificuldade - Média/Difícil 150 euros por pessoa até 26 de Novembro Após essa data preço sob consulta Alojamento e pequeno almoço Incluídos",
-      "tag": "Caminhada",
-      "endDate": "2026-12-06",
-      "multiDay": true,
-      "status": "Esgotado",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://static.wixstatic.com/media/1cceb1_fa736e1a00fe499fbda349581730400c~mv2.jpg/v1/fill/w_2400,h_2400,al_c,q_90/1cceb1_fa736e1a00fe499fbda349581730400c~mv2.jpg",
-      "image_checked_at": "2026-11-22",
-      "verified": false
-    },
-    {
-      "id": "web-e041066fafc1ac7",
-      "title": "Trekking “Alma Castreja” (Serra da Peneda, 5 de Dezembro)",
-      "date": "2026-12-05",
-      "organizer": "RB Hiking & Trekking",
-      "url": "https://barbosa-trekking.pt/trekking-alma-castreja-serra-da-peneda",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
-      "region": "",
-      "area": "",
-      "time": "09:00",
-      "km": 17.0,
-      "gain": null,
-      "duration": null,
-      "price": 30.0,
-      "difficulty": null,
-      "description": "Consultar informações e inscrições junto do organizador.",
-      "tag": "Caminhada",
-      "date_verified": "official_detail",
-      "last_seen_at": "2026-11-08",
-      "source_name": "RB Hiking & Trekking",
-      "last_confirmed_at": "2026-11-08T13:17:59+00:00",
-      "image_checked_at": "2026-11-22",
-      "image": "https://barbosa-trekking.pt/wp-content/uploads/2021/12/Alma_Castreja_6_DEZ_26-009801.jpg"
-    },
-    {
-      "id": "web-f13821e5fffd00e",
-      "title": "Caminhando entre Lagoas de Sintra",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-lagoas-sintra",
-      "town": "Por confirmar",
-      "start": "Parque de estacionamento da Lagoa Azul",
-      "region": "",
-      "area": "",
-      "time": "09:30",
-      "km": null,
-      "gain": null,
-      "duration": 4.5,
-      "price": 10.0,
-      "difficulty": 1,
-      "description": "Esta Caminhada da Caminhando tem inicio na Lagoa Azul, percorre caminhos e trilhos de grande beleza, fazendo com que os caminheiros cheguem até à Barragem do Rio da Mula, segue pelo já “famoso” Trilho das Pontes em direcção ao Convento dos Capuchos, para depoi",
-      "tag": "Caminhada",
-      "endTime": "14:00",
-      "status": "",
-      "status_checked_at": "2026-12-04",
-      "lat": 38.76751944,
-      "lon": -9.39680556,
-      "verified": true,
-      "last_seen_at": "2026-12-04",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-04T14:47:09+00:00",
-      "image": "https://caminhando.pt/wp-content/uploads/2017/11/caminhada-lagoas-serra-sintra-lagoa-azul-rio-da-mula-caminhando-19.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-afd0c0f9c89fae5",
-      "title": "Caminhando entre Marmitas, Vales e Varandas",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-entre-marmitas-vales-e-varandas",
-      "town": "Por confirmar",
-      "start": "Cafetaria Casa da Ti Alice, EM545, Pedreiras, Sesimbra",
-      "region": "",
-      "area": "",
-      "time": "09:30",
-      "km": null,
-      "gain": null,
-      "duration": 4.5,
-      "price": 10.0,
-      "difficulty": null,
-      "description": "Esta proposta de Caminhada da Caminhando segue por trilhos e alguns caminhos rurais, em direcção ao Oceano Atlântico, numa caminhada de perfeita comunhão com a Natureza. Teremos ainda uma perspectiva fantástica da Falésia da Serra do Risco, por sinal a mais al",
-      "tag": "Caminhada",
-      "endTime": "14:00",
-      "status": "",
-      "status_checked_at": "2026-12-04",
-      "lat": 38.46001667,
-      "lon": -9.07476389,
-      "verified": true,
-      "last_seen_at": "2026-12-04",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-04T14:47:09+00:00",
-      "image": "https://caminhando.pt/wp-content/uploads/2018/04/caminhada-passeio-arrabida-setubal-caminhando-10.jpg",
-      "image_checked_at": "2026-11-30"
-    },
-    {
-      "id": "web-d8553b6667bcb7e",
-      "title": "Caminhando no Planalto das Cesaredas e Vale Cornaga",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-no-planalto-das-cesaredas-e-vale-cornaga",
-      "town": "Por confirmar",
-      "start": "Junta de Freguesia do Reguengo Grande",
-      "region": "",
-      "area": "",
-      "time": "09:30",
-      "km": null,
-      "gain": null,
-      "duration": 4.25,
-      "price": 12.0,
-      "difficulty": null,
-      "description": "Neste evento iremos caminhar no Planalto das Cesaredas, na zona Oeste, com passagem pelo magnífico Vale Cornaga, onde corre o Rio Galvão, com as suas pontes, Azenha e uma Cascata num bonito cenário natural, bem perto do Reguengo Grande. Mais um evento a não pe",
-      "tag": "Caminhada",
-      "endTime": "13:45",
-      "status": "",
-      "status_checked_at": "2026-11-29",
-      "lat": 39.28450278,
-      "lon": -9.22053611,
-      "verified": true,
-      "last_seen_at": "2026-11-29",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-11-29T15:32:06+00:00",
-      "image": "https://caminhando.pt/wp-content/uploads/2024/07/caminhada-cesaredas-vale-cornaga-caminhando-8.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-3102a30b0cf56cc",
-      "title": "Da Quinta da Ribafria ao Centro Histórico de Sintra",
-      "date": "2026-12-05",
-      "organizer": "Hike Land",
-      "url": "https://www.hikeland.pt/eventos/da-quinta-da-ribafria-ao-centro-historico-de-sintra-3",
-      "town": "Parque de estacionamento à entrada da Quinta da Ribafri",
-      "start": "Parque de estacionamento à entrada da Quinta da Ribafri",
-      "region": "",
-      "area": "",
-      "time": "09:30",
-      "km": 17.0,
-      "gain": 550,
-      "duration": 6.5,
-      "price": 15.0,
-      "difficulty": null,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://www.hikeland.pt/wp-content/uploads/2025/11/GOPR9479_1762332513918_Site-e1763016728807.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-58e85b569d826d3",
-      "title": "Vale do Rio Bestança",
-      "date": "2026-12-05",
-      "organizer": "Trekking Roots",
-      "url": "https://trekkingroots.pt/caminhada/vale-do-rio-bestanca",
-      "town": "Vila de Muros, Cinfães",
-      "start": "Vila de Muros, Cinfães",
-      "region": "",
-      "area": "",
-      "time": "09:30",
-      "km": 13.0,
-      "gain": 840,
-      "duration": null,
-      "price": 20.0,
-      "difficulty": null,
-      "description": "No dia 5 de dezembro, a Trekking Roots convida-te a descobrir o fabuloso Vale do Rio Bestança, um dos últimos rios verdadeiramente puros e selvagens do país...",
-      "tag": "Caminhada",
-      "status": "Esgotado",
-      "status_checked_at": "2026-12-05",
-      "lat": 41.041293,
-      "lon": -8.058946,
-      "verified": true,
-      "last_seen_at": "2026-12-05",
-      "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://trekkingroots.pt/assets/images/caminhadas/6aecf0e8a0f1c.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-d9cdbf9e1d28aa5",
-      "title": "Natal Green Trekker: Caminhada + Almoço em Palmela",
-      "date": "2026-12-05",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/natal-green-trekker-caminhada-almoco-em-palmela",
-      "town": "Por confirmar",
-      "start": "Restaurante Dona Isilda",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 9.0,
-      "gain": null,
-      "duration": 3.0,
-      "price": 40.0,
-      "difficulty": null,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-04",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-04T14:47:09+00:00",
-      "image": "https://www.greentrekker.pt/site/assets/files/204575/moinhos_palmela_caminheiros_natal.700x700.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-4ad43fb49334036",
-      "title": "Por Trilhos da Trafaria",
-      "date": "2026-12-05",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/por-trilhos-da-trafaria-3",
-      "town": "Por confirmar",
-      "start": "9h00 Estação Fluvial de Belém Transtejo (barco às 9h30) - Ponto de encontro 2: 10h00 Estação Fl",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 11.0,
-      "gain": 229,
-      "duration": 4.5,
-      "price": 15.0,
-      "difficulty": null,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-11-25",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-11-25T17:09:59+00:00",
-      "image": "https://www.greentrekker.pt/site/assets/files/204196/dsc_0941_1.700x700.jpg",
-      "image_checked_at": "2026-10-22",
-      "verified": false
-    },
-    {
-      "id": "web-5c4aeebd6f3a266",
-      "title": "Rios e levadas do Marão",
-      "date": "2026-12-05",
-      "organizer": "Montanhas do Norte",
-      "url": "https://montanhasdonorte.pt/tour/rios-e-levadas-do-marao-2",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 14.0,
-      "gain": null,
-      "duration": 6.0,
-      "price": null,
-      "difficulty": null,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Montanhas do Norte",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://montanhasdonorte.pt/wp-content/uploads/2025/04/DSC_0546.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-983f53546a785c2",
-      "title": "Rota do Ouro Negro/Rio de Frades - Arouca",
-      "date": "2026-12-05",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/rota-do-ouro-negro",
-      "town": "Por confirmar",
-      "start": "Capela de Santa Catarina de Fuste, Moldes",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 12.0,
-      "gain": null,
-      "duration": 5.0,
-      "price": 15.0,
-      "difficulty": 3,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-11-25",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-11-25T17:09:59+00:00",
-      "image": "https://www.greentrekker.pt/site/assets/files/205544/mg_6771.700x700.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-81dd507f327a995",
-      "title": "Vila Sassetti: à descoberta do jardim do Éden",
-      "date": "2026-12-05",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/segredos-das-plantas-da-vila-sassetti-11",
-      "town": "Por confirmar",
-      "start": "Junto ao Palácio Nacional de Sintra",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 6.0,
-      "gain": null,
-      "duration": 3.5,
-      "price": 15.0,
-      "difficulty": 2,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-04",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-04T14:47:09+00:00",
-      "image": "https://www.greentrekker.pt/site/assets/files/205116/vila_sassetti-_sintra-_portugal-_2019-05-25-_dd_77.700x700.jpg",
-      "image_checked_at": "2026-11-22",
-      "lat": 38.79721944,
-      "lon": -9.39056389,
-      "verified": true
-    },
-    {
-      "id": "web-5021b29eb4e7d3e",
-      "title": "Bosques Outonais nas Aldeias de Alvaiázere",
-      "date": "2026-12-05",
-      "organizer": "Hike Land",
-      "url": "https://www.hikeland.pt/eventos/bosques-outonais-nas-aldeias-de-alvaiazere-3",
-      "town": "Na localidade de Cortiça (concelho de Alvaiázere)",
-      "start": "Parque de estacionamento junto à Quinta da Cortiça",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 10.0,
-      "gain": 135,
-      "duration": 3.5,
-      "price": 12.0,
-      "difficulty": 1,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://www.hikeland.pt/wp-content/uploads/2024/11/DSC06016_Site-e1731604266847.jpg",
-      "image_checked_at": "2026-11-22",
-      "verified": false
-    },
-    {
-      "id": "web-6ea1120c42ac188",
-      "title": "Floresta Encantada do Mezio",
-      "date": "2026-12-05",
-      "organizer": "Mais Trilhos",
-      "url": "https://maistrilhos.pt/caminhadas/floresta-encantada-do-mezio",
-      "town": "Por confirmar",
-      "start": "Porta do Mezio, Arcos de Valdevez",
-      "region": "",
-      "area": "",
-      "time": "13:00",
-      "km": 10.0,
-      "gain": 450,
-      "duration": 5,
-      "price": 20.0,
-      "difficulty": 2,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://maistrilhos.pt/images/servicos/floresta-encantada-do-mezio-1.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-7233c3b447dfebf",
-      "title": "Caminhando na Magia do Natal de Sintra",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-na-magia-do-natal-de-sintra",
-      "town": "Por confirmar",
-      "start": "Praça Dom Fernando II - São Pedro de Penaferrim",
-      "region": "",
-      "area": "",
-      "time": "17:45",
-      "km": null,
-      "gain": null,
-      "duration": 2.75,
-      "price": 10.0,
-      "difficulty": null,
-      "description": "Esta proposta de Caminhada tem inicio no junto ao Parque de Merendas do Castelo de Sesimbra e percorrer as encostas de Sesimbra, com fantásticas vistas sobre o mar, não esquecendo alguns dos recantes mais belos de toda a costa da Arrábida, num percurso inesque",
-      "tag": "Caminhada",
-      "endTime": "20:30",
-      "status": "",
-      "status_checked_at": "2026-12-05",
-      "lat": 38.79025,
-      "lon": -9.37958056,
-      "verified": true,
-      "last_seen_at": "2026-12-05",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://caminhando.pt/wp-content/uploads/2023/12/caminhada-luzes-natal-sintra-caminhando-1.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-9e6c33de5eb6dba",
-      "title": "Caminhada de Natal Miradouros e Luzes de Lisboa",
-      "date": "2026-12-05",
-      "organizer": "Hike Land",
-      "url": "https://www.hikeland.pt/eventos/caminhada-de-natal-miradouros-e-luzes-de-lisboa-7",
-      "town": "Na Praça do Comércio (Terreiro do Paço)",
-      "start": "Na Praça do Comércio (Terreiro do Paço)",
-      "region": "",
-      "area": "",
-      "time": "18:00",
-      "km": 9.0,
-      "gain": 350,
-      "duration": 4.0,
-      "price": 12.0,
-      "difficulty": 2,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://www.hikeland.pt/wp-content/uploads/2019/11/IMG_1954-e1573484251811.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-e9d68cb21e17950",
-      "title": "Caminhando na Rota das Luzes de Natal",
-      "date": "2026-12-05",
-      "organizer": "Caminhando.pt",
-      "url": "https://caminhando.pt/eventos/caminhando-na-rota-das-luzes-de-natal",
-      "town": "Por confirmar",
-      "start": "Junto à Estátua D. José no Terreiro do Paço Praça do Comércio, 1100-148 Lisboa, Portugal",
-      "region": "",
-      "area": "",
-      "time": "18:20",
-      "km": null,
-      "gain": null,
-      "duration": 3.1667,
-      "price": 10.0,
-      "difficulty": null,
-      "description": "Esta caminhada de Natal inicia junto à Estátua de D. José, bem no centro da Praça do Comércio. A partir desse ponto percorreremos várias ruas, praças, escadarias, miradouros, num ziguezaguear citadino que tem como principal objectivo mostrar as melhores ilumin",
-      "tag": "Caminhada",
-      "endTime": "21:30",
-      "status": "",
-      "status_checked_at": "2026-12-05",
-      "lat": 38.70760278,
-      "lon": -9.13628333,
-      "verified": true,
-      "last_seen_at": "2026-12-05",
-      "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05",
-      "image": "https://caminhando.pt/wp-content/uploads/2018/09/caminhada-luzes-natal-lisboa-caminhando16.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-b628cb891c08aa6",
-      "title": "Cordilheira Cantábrica - Bosques ancestrais do Courel a Terra do Urso Pardo",
-      "date": "2026-12-05",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/em-terras-do-urso-pardo-bosques-magicos-do-courel-5",
-      "town": "Por confirmar",
-      "start": "Casa Ferreiro em Seoane do Courel ( Lugo / Galiza ) https://www",
-      "region": "",
-      "area": "",
-      "time": "20:00",
-      "km": 15.0,
-      "gain": 750,
-      "duration": 6.0,
-      "price": 450.0,
-      "difficulty": null,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "endDate": "2026-12-08",
-      "multiDay": true,
-      "last_seen_at": "2026-11-19",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-11-19T15:43:26+00:00",
-      "image_checked_at": "2026-11-26"
-    },
-    {
-      "id": "web-a0c50d735ae81d3",
-      "title": "Dos Carvalhais da Malcata à Aldeia Histórica de Sortelha",
-      "date": "2026-12-05",
-      "organizer": "Hike Land",
-      "url": "https://www.hikeland.pt/eventos/dos-carvalhais-da-malcata-a-aldeia-historica-de-sortelha-3",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
-      "region": "",
-      "area": "",
-      "time": "",
-      "km": 13.0,
-      "gain": 285,
-      "duration": 5.0,
-      "price": null,
-      "difficulty": 2,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://www.hikeland.pt/wp-content/uploads/2021/02/IMG_7580_site-e1677764406902.jpg",
-      "image_checked_at": "2026-11-29"
-    },
-    {
-      "id": "web-03f3918254158a8",
-      "title": "Vamos ao Barro e à Azeitona",
-      "date": "2026-12-05",
-      "organizer": "DRenergies",
-      "url": "https://www.drenergies.com/calendario-inscricoes-caminhadas",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
-      "region": "",
-      "area": "",
-      "time": "",
-      "km": null,
-      "gain": null,
-      "duration": null,
-      "price": null,
-      "difficulty": null,
-      "description": "Consultar informações e inscrições junto do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "DRenergies",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image_checked_at": "2026-11-22"
-    },
     {
       "id": "web-f4202dffbcae6f8",
       "title": "Trekking ao Pico da Nevosa (Serra do Gerês, 6 de Dezembro)",
@@ -984,9 +341,9 @@
       "difficulty": 2,
       "description": "Levada da Víbora O trilho da Levada da Víbora e Moinhos de Rei está inserido na Serra da Cabreira, Cabeceiras de Basto. O percurso segue lado a lado com a",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Indoeu",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://indoeu.pt/wp-content/uploads/elementor/thumbs/Capa_LevVibora-runoc0z92q1yqha1lnr3kd6trt41p8sofhbfpjot0k.jpeg",
       "image_checked_at": "2026-11-22"
     },
@@ -1070,13 +427,13 @@
       "description": "Uma caminhada para descobrir alguns dos recantos mais bonitos da Serra do Marão, onde a água e a montanha se encontram numa paisagem de grande beleza natural...",
       "tag": "Caminhada",
       "status": "Esgotado",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.289958,
       "lon": -7.985937,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://trekkingroots.pt/assets/images/caminhadas/6aed0df2379af.jpg",
       "image_checked_at": "2026-11-22"
     },
@@ -1103,154 +460,6 @@
       "last_confirmed_at": "2026-12-05T15:37:07+00:00",
       "image": "https://montanhasdonorte.pt/wp-content/uploads/2026/11/DSC_0895.jpg",
       "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-06578032e04a62d",
-      "title": "Brandas de Sistelo Caminhos da Transumancia Arcos de Valdevez",
-      "date": "2026-12-06",
-      "organizer": "Hike Land",
-      "url": "https://www.hikeland.pt/eventos/brandas-de-sistelo-caminhos-da-transumancia-arcos-de-valdevez",
-      "town": "Cruzeiro de Sistelo",
-      "start": "Cruzeiro de Sistelo",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 10.5,
-      "gain": 615,
-      "duration": 5.5,
-      "price": 15.0,
-      "difficulty": null,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://www.hikeland.pt/wp-content/uploads/2019/07/65524410_2255920054738202_3318126329404063744_o-e1562684280884.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-385180a7de2a4ec",
-      "title": "Pelas Arribas do Atlantico de Sao Juliao a Samarra Sintra",
-      "date": "2026-12-06",
-      "organizer": "Hike Land",
-      "url": "https://www.hikeland.pt/eventos/pelas-arribas-do-atlantico-de-sao-juliao-a-samarra-sintra",
-      "town": "Parque de estacionamento junto à Capela de São Julião",
-      "start": "Parque de estacionamento junto à Capela de São Julião",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 14.0,
-      "gain": 450,
-      "duration": 5.0,
-      "price": 15.0,
-      "difficulty": 2,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/IMG_3426_Site-e1793875131417.jpg",
-      "image_checked_at": "2026-11-22"
-    },
-    {
-      "id": "web-67861b1603aeff8",
-      "title": "À descoberta da Lagoa Azul - Serra de Sintra",
-      "date": "2026-12-06",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/a-descoberta-da-lagoa-azul-23",
-      "town": "Por confirmar",
-      "start": "Parque estacionamento da Lagoa Azul",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 13.0,
-      "gain": 490,
-      "duration": 5.0,
-      "price": 15.0,
-      "difficulty": 2,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-11-10",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-11-10T14:49:54+00:00",
-      "lat": 38.76754167,
-      "lon": -9.39682222,
-      "verified": true,
-      "image_checked_at": "2026-11-26"
-    },
-    {
-      "id": "web-952ecf098c61dc6",
-      "title": "À descoberta de Vale de Poldros",
-      "date": "2026-12-06",
-      "organizer": "Mais Trilhos",
-      "url": "https://maistrilhos.pt/caminhadas/a-descoberta-de-vale-de-poldros",
-      "town": "Por confirmar",
-      "start": "Capela de Santo António de Vale de Poldros, Riba de Mouro",
-      "region": "",
-      "area": "",
-      "time": "10:00",
-      "km": 14.0,
-      "gain": 400,
-      "duration": 5.0,
-      "price": 15.0,
-      "difficulty": 3,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://maistrilhos.pt/images/servicos/a-descoberta-de-vale-de-poldros.jpg",
-      "image_checked_at": "2026-11-22",
-      "verified": false
-    },
-    {
-      "id": "web-041ba9e69ecd43e",
-      "title": "Parada de Lindoso e os seus encantos + termas ao ar livre",
-      "date": "2026-12-06",
-      "time": "10:30",
-      "organizer": "Montanhas Dentro",
-      "url": "https://montanhasdentro.pt/evento/120/parada-de-lindoso-e-os-seus-encantos-termas-ao-ar-livre",
-      "town": "estrada EN304-1, Parada de Lindoso",
-      "start": "Parada de Lindoso (Ponte da Barca)",
-      "region": "",
-      "area": "",
-      "km": 6.6,
-      "gain": 235,
-      "duration": null,
-      "price": 15.0,
-      "difficulty": null,
-      "description": "Ver programa e confirmação de detalhes no site do organizador.",
-      "tag": "Caminhada",
-      "date_verified": "official_detail",
-      "last_seen_at": "2026-11-12",
-      "source_name": "Montanhas Dentro",
-      "last_confirmed_at": "2026-11-12T15:07:56+00:00",
-      "image_checked_at": "2026-11-22",
-      "image": "https://montanhasdentro.pt/evento/120/imagem.jpg?v=2805"
-    },
-    {
-      "id": "web-57633469049db8d",
-      "title": "Passeio em Monsanto",
-      "date": "2026-12-06",
-      "organizer": "CAAL — Clube de Actividades de Ar Livre",
-      "url": "https://clubearlivre.org/produto/passeio-em-monsanto-dezembro",
-      "town": "Por confirmar",
-      "start": "Por confirmar",
-      "region": "",
-      "area": "",
-      "time": "",
-      "km": null,
-      "gain": null,
-      "duration": null,
-      "price": 0.0,
-      "difficulty": null,
-      "description": "Caminhar na natureza é um convite permanente à descoberta e à atenção aos detalhes. Há sempre recantos novos que se revelam a quem avança com tempo e curiosidade, mas mesmo um percurso habitual nunca é verdadeiramente igual: a cada mês, a paisagem transforma-s",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
-      "source_name": "CAAL — Clube de Actividades de Ar Livre",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "image": "https://clubearlivre.org/wp-content/uploads/2026/04/CAAL_20260111_Monsanto_01.jpeg",
-      "image_checked_at": "2026-12-03"
     },
     {
       "id": "web-98567d51b94f88f",
@@ -1325,6 +534,154 @@
       "image_checked_at": "2026-11-22"
     },
     {
+      "id": "web-06578032e04a62d",
+      "title": "Brandas de Sistelo Caminhos da Transumancia Arcos de Valdevez",
+      "date": "2026-12-06",
+      "organizer": "Hike Land",
+      "url": "https://www.hikeland.pt/eventos/brandas-de-sistelo-caminhos-da-transumancia-arcos-de-valdevez",
+      "town": "Cruzeiro de Sistelo",
+      "start": "Cruzeiro de Sistelo",
+      "region": "",
+      "area": "",
+      "time": "10:00",
+      "km": 10.5,
+      "gain": 615,
+      "duration": 5.5,
+      "price": 15.0,
+      "difficulty": null,
+      "description": "Consultar os detalhes na página do organizador.",
+      "tag": "Caminhada",
+      "last_seen_at": "2026-12-06",
+      "source_name": "Hike Land",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2019/07/65524410_2255920054738202_3318126329404063744_o-e1562684280884.jpg",
+      "image_checked_at": "2026-11-22"
+    },
+    {
+      "id": "web-385180a7de2a4ec",
+      "title": "Pelas Arribas do Atlantico de Sao Juliao a Samarra Sintra",
+      "date": "2026-12-06",
+      "organizer": "Hike Land",
+      "url": "https://www.hikeland.pt/eventos/pelas-arribas-do-atlantico-de-sao-juliao-a-samarra-sintra",
+      "town": "Parque de estacionamento junto à Capela de São Julião",
+      "start": "Parque de estacionamento junto à Capela de São Julião",
+      "region": "",
+      "area": "",
+      "time": "10:00",
+      "km": 14.0,
+      "gain": 450,
+      "duration": 5.0,
+      "price": 15.0,
+      "difficulty": 2,
+      "description": "Consultar os detalhes na página do organizador.",
+      "tag": "Caminhada",
+      "last_seen_at": "2026-12-06",
+      "source_name": "Hike Land",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/IMG_3426_Site-e1793875131417.jpg",
+      "image_checked_at": "2026-11-22"
+    },
+    {
+      "id": "web-67861b1603aeff8",
+      "title": "À descoberta da Lagoa Azul - Serra de Sintra",
+      "date": "2026-12-06",
+      "organizer": "GreenTrekker",
+      "url": "https://www.greentrekker.pt/agenda/a-descoberta-da-lagoa-azul-23",
+      "town": "Por confirmar",
+      "start": "Parque estacionamento da Lagoa Azul",
+      "region": "",
+      "area": "",
+      "time": "10:00",
+      "km": 13.0,
+      "gain": 490,
+      "duration": 5.0,
+      "price": 15.0,
+      "difficulty": 2,
+      "description": "Consultar os detalhes na página do organizador.",
+      "tag": "Caminhada",
+      "last_seen_at": "2026-11-10",
+      "source_name": "GreenTrekker",
+      "last_confirmed_at": "2026-11-10T14:49:54+00:00",
+      "lat": 38.76754167,
+      "lon": -9.39682222,
+      "verified": true,
+      "image_checked_at": "2026-11-26"
+    },
+    {
+      "id": "web-952ecf098c61dc6",
+      "title": "À descoberta de Vale de Poldros",
+      "date": "2026-12-06",
+      "organizer": "Mais Trilhos",
+      "url": "https://maistrilhos.pt/caminhadas/a-descoberta-de-vale-de-poldros",
+      "town": "Por confirmar",
+      "start": "Capela de Santo António de Vale de Poldros, Riba de Mouro",
+      "region": "",
+      "area": "",
+      "time": "10:00",
+      "km": 14.0,
+      "gain": 400,
+      "duration": 5.0,
+      "price": 15.0,
+      "difficulty": 3,
+      "description": "Consultar os detalhes na página do organizador.",
+      "tag": "Caminhada",
+      "last_seen_at": "2026-12-06",
+      "source_name": "Mais Trilhos",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image": "https://maistrilhos.pt/images/servicos/a-descoberta-de-vale-de-poldros.jpg",
+      "image_checked_at": "2026-11-22",
+      "verified": false
+    },
+    {
+      "id": "web-041ba9e69ecd43e",
+      "title": "Parada de Lindoso e os seus encantos + termas ao ar livre",
+      "date": "2026-12-06",
+      "time": "10:30",
+      "organizer": "Montanhas Dentro",
+      "url": "https://montanhasdentro.pt/evento/120/parada-de-lindoso-e-os-seus-encantos-termas-ao-ar-livre",
+      "town": "estrada EN304-1, Parada de Lindoso",
+      "start": "Parada de Lindoso (Ponte da Barca)",
+      "region": "",
+      "area": "",
+      "km": 6.6,
+      "gain": 235,
+      "duration": null,
+      "price": 15.0,
+      "difficulty": null,
+      "description": "Ver programa e confirmação de detalhes no site do organizador.",
+      "tag": "Caminhada",
+      "date_verified": "official_detail",
+      "last_seen_at": "2026-11-12",
+      "source_name": "Montanhas Dentro",
+      "last_confirmed_at": "2026-11-12T15:07:56+00:00",
+      "image_checked_at": "2026-11-22",
+      "image": "https://montanhasdentro.pt/evento/120/imagem.jpg?v=2805"
+    },
+    {
+      "id": "web-57633469049db8d",
+      "title": "Passeio em Monsanto",
+      "date": "2026-12-06",
+      "organizer": "CAAL — Clube de Actividades de Ar Livre",
+      "url": "https://clubearlivre.org/produto/passeio-em-monsanto-dezembro",
+      "town": "Por confirmar",
+      "start": "Por confirmar",
+      "region": "",
+      "area": "",
+      "time": "",
+      "km": null,
+      "gain": null,
+      "duration": null,
+      "price": 0.0,
+      "difficulty": null,
+      "description": "Caminhar na natureza é um convite permanente à descoberta e à atenção aos detalhes. Há sempre recantos novos que se revelam a quem avança com tempo e curiosidade, mas mesmo um percurso habitual nunca é verdadeiramente igual: a cada mês, a paisagem transforma-s",
+      "tag": "Caminhada",
+      "last_seen_at": "2026-12-05",
+      "source_name": "CAAL — Clube de Actividades de Ar Livre",
+      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "image": "https://clubearlivre.org/wp-content/uploads/2026/04/CAAL_20260111_Monsanto_01.jpeg",
+      "image_checked_at": "2026-12-03"
+    },
+    {
       "id": "web-394784ddc352401",
       "title": "Trekking aos Prados da Messe e Alto do Borrageiro (Serra do Gerês) — Data por confirmar",
       "date": "2026-12-07",
@@ -1369,13 +726,13 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.84030278,
       "lon": -9.46063056,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://caminhando.pt/wp-content/uploads/2018/05/caminhada-azenhas-magoito-serra-de-sintra-caminhando-20.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1397,9 +754,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2021/06/IMG_2014-FILEminimizer.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1421,9 +778,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Montanhas do Norte",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://montanhasdonorte.pt/wp-content/uploads/2024/04/DSC_0065-Editar.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1445,9 +802,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2023/10/DSC07353_Site-e1697400522823.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1469,9 +826,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2025/02/GOPR8250_1740474307358-e1740507009753.jpg",
       "image_checked_at": "2026-12-04"
     },
@@ -1493,9 +850,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/204282/p1030882.700x700.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1517,9 +874,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/206161/img_20220221_101447.700x700.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1542,10 +899,10 @@
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Clube de Montanhismo da Guarda",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.montanhismo-guarda.pt/portal/wp-content/uploads/2026/01/Cartaz_MarchaDIM_2026_3-scaled.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1571,14 +928,14 @@
       "multiDay": true,
       "endDate": "2026-12-13",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
       "image": "https://caminhando.pt/wp-content/uploads/2026/10/caminhando-luzes-agueda-2026-c.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1601,9 +958,9 @@
       "description": "Consultar informações e inscrições junto do organizador.",
       "tag": "Caminhada",
       "date_verified": "official_detail",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "RB Hiking & Trekking",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://barbosa-trekking.pt/wp-content/uploads/2021/12/Iteiro_12_DEZ_26-009982.jpg",
       "image_checked_at": "2026-11-29",
       "alias_ids": [
@@ -1629,10 +986,10 @@
       "description": "12 de dezembro de 2026 Percurso circular - 15 km Desnível positivo + 677 m Dificuldade: Difícil Desde 25 € por pessoa",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://static.wixstatic.com/media/1cceb1_61fec15275984958b013196fc05a9a8a~mv2.jpg/v1/fill/w_2400,h_2400,al_c,q_90/1cceb1_61fec15275984958b013196fc05a9a8a~mv2.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1654,9 +1011,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://maistrilhos.pt/images/servicos/pitoes-das-junias-subida-a-capela-branca.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1678,9 +1035,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/8_Site-e1793968781123.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1704,14 +1061,14 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.79186111,
       "lon": -9.41919167,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
       "image": "https://caminhando.pt/wp-content/uploads/2017/12/caminhada-serra-sintra-penedo-17.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1735,13 +1092,13 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.54526667,
       "lon": -8.92758611,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://caminhando.pt/wp-content/uploads/2018/12/caminhadas-serra-sao-luis-palmela-arrabida-caminhando1.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -1763,9 +1120,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2023/08/DSC02249_Site-e1691759318341.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1809,9 +1166,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2023/03/DSC09578_Site_1-e1679557996435.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1833,9 +1190,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2018/12/CAPA_BOSQUESLOUSÃ_SMARK-e1560112992777.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1857,9 +1214,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/IMG_5812-e1794504157651.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1881,9 +1238,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/Foto-de-Capa-Miradouro-Ateanha-e1794427485871.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1905,9 +1262,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/DSC01578_Site-e1793879044570.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1930,10 +1287,10 @@
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Clube de Montanhismo da Guarda",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.montanhismo-guarda.pt/portal/wp-content/uploads/2026/10/CartazApresentacaoLivroJoaoGarcia2026_1-scaled.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1955,9 +1312,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2019/11/IMG_1954-e1573484251811.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -1979,9 +1336,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/204185/cabeca-aldeia-natal-19-1.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2003,9 +1360,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/204603/p3140284.700x700.jpg",
       "image_checked_at": "2026-11-29",
       "lat": 38.73123333,
@@ -2030,9 +1387,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205269/101020-1.700x700.jpg",
       "image_checked_at": "2026-11-29",
       "lat": 38.76754167,
@@ -2057,9 +1414,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205125/074-1.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2081,9 +1438,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205540/p1010262.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2105,9 +1462,9 @@
       "difficulty": null,
       "description": "Sábado, 12 de Dezembro, regressamos à Serra da Calhandriz para mais uma sementeira de sobreiros, azinheiras e carvalhos. Iniciaremos a nossa atividade na vila com o mesmo nome, subindo progressivamente até atingir o cume, de onde é possível contemplar o Tejo. ",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "CAAL — Clube de Actividades de Ar Livre",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://clubearlivre.org/wp-content/uploads/2026/11/CAAL_20261223_Bolotada_01.jpeg",
       "image_checked_at": "2026-11-29"
     },
@@ -2129,9 +1486,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205089/galeria-do-loreto-c-museu-da-agua-epal-1-1024x683.700x700.jpg",
       "image_checked_at": "2026-11-29",
       "lat": 38.72145833,
@@ -2156,9 +1513,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205167/2.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2180,14 +1537,14 @@
       "difficulty": 1,
       "description": "O Natal é tempo de partilha, reencontros e bons momentos à mesa. No dia 13 de dezembro, a Trekking Roots convida-te para um dia especial, pensado para juntar a malta dos trilhos e celebrar mais um ano de caminhadas, aventuras e histórias partilhadas.",
       "tag": "Caminhada",
-      "status": "Esgotado",
-      "status_checked_at": "2026-12-05",
+      "status": "",
+      "status_checked_at": "2026-12-06",
       "lat": 41.162813,
       "lon": -8.592803,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://trekkingroots.pt/assets/images/caminhadas/6ad304109b250.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2209,9 +1566,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://maistrilhos.pt/images/servicos/ascensao-as-gralheiras-1.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2235,13 +1592,13 @@
       "tag": "Caminhada",
       "endTime": "13:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.97782222,
       "lon": -9.04063611,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://caminhando.pt/wp-content/uploads/2017/11/caminhada-cardosas-cachoeiras-9.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -2269,9 +1626,9 @@
       "lon": -8.073581,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.caminhadassmile.pt/wp-content/uploads/2026/10/Porta-da-Ideia.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2293,9 +1650,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.hikeland.pt/wp-content/uploads/2026/10/DSC09624_Site-e1792582197949.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2323,9 +1680,9 @@
       "lon": -9.422074,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.caminhadassmile.pt/wp-content/uploads/2025/07/Trilho-do-Rio-da-Mula.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2349,13 +1706,13 @@
       "tag": "Caminhada",
       "endTime": "13:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.74354722,
       "lon": -8.98133056,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://caminhando.pt/wp-content/uploads/2018/01/caminhada-salinas-samouco-flamingos-caminhando-15.jpg",
       "image_checked_at": "2026-12-02"
     },
@@ -2378,10 +1735,10 @@
       "description": "Este Natal, queremos juntar à mesa quem faz parte das nossas aventuras, juntamente com familiares e amigos! Um dia de reencontros, boa comida, muitas histórias e uma caminhada opcional pelas montanhas de Arouca. Porque os melhores momentos são aqueles que part",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://static.wixstatic.com/media/1cceb1_cc6f423268494586af780cd7888609ed~mv2.jpg/v1/fill/w_2400,h_3000,al_c,q_90/1cceb1_cc6f423268494586af780cd7888609ed~mv2.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2403,9 +1760,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Montanhas do Norte",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://montanhasdonorte.pt/wp-content/uploads/2026/11/DSC_0174.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2427,9 +1784,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205161/p1010990.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2451,9 +1808,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205081/sintra-cascais-natural-park.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2475,9 +1832,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/204607/p1010730_-_copia-1.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2499,9 +1856,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205205/0064-1.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2523,9 +1880,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/204423/dscf9823.700x700.jpg",
       "image_checked_at": "2026-11-29",
       "lat": 40.39511111,
@@ -2550,9 +1907,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205667/1229099-d9239172c5d2d0fc879015feb208ca35.700x700.jpeg",
       "image_checked_at": "2026-11-29"
     },
@@ -2575,9 +1932,9 @@
       "description": "Consultar informações e inscrições junto do organizador.",
       "tag": "Caminhada",
       "date_verified": "official_detail",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.caminhadassmile.pt/wp-content/uploads/2026/04/Caminhada-pelas-Levadas-em-Jugueiros.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2599,9 +1956,9 @@
       "difficulty": null,
       "description": "Percurso circular, pouco extenso, sem grandes declives nem dificuldades, com partida e chegada da Estação da CP de Queluz-Belas, que nos levará à descoberta da Cidade de Queluz que não é só um subúrbio de Lisboa, mas o local de uma das jóias do património arqu",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "CAAL — Clube de Actividades de Ar Livre",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://clubearlivre.org/wp-content/uploads/2026/11/CAAL_20261213_Queluz_02.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2623,9 +1980,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "image": "https://www.greentrekker.pt/site/assets/files/205200/654157269_2129549384499403_884208679350343263_n.700x700.jpg",
       "image_checked_at": "2026-11-29"
     },
@@ -2647,9 +2004,9 @@
       "difficulty": null,
       "description": "Nesta época do ano, Lisboa veste-se de luz e as suas ruas e praças ganham uma animação especial. Propomos um passeio pela Baixa e pelo Chiado, começando na Praça do Comércio, junto ao Lisboa Story Centre, e seguindo pela Rua Augusta, com uma passagem pela Praç",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "CAAL — Clube de Actividades de Ar Livre",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-61cbbb9da49d216",
@@ -2671,13 +2028,15 @@
       "tag": "Caminhada",
       "endTime": "13:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 39.05613056,
       "lon": -9.00692222,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2018/10/caminhada-alenquer-caminhando-20.jpg"
     },
     {
       "id": "web-e298734e8849ea2",
@@ -2699,14 +2058,16 @@
       "tag": "Caminhada",
       "endTime": "13:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.86072222,
       "lon": -9.33280556,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2026/01/caminhada-montgelavar-ribeira-cabrela-bajouca-armes-caminhando-12.jpg"
     },
     {
       "id": "web-cd24979ec14da17",
@@ -2728,14 +2089,16 @@
       "tag": "Caminhada",
       "endTime": "13:45",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.92702222,
       "lon": -9.00599167,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2017/12/caminhada-alhandra-1.jpg"
     },
     {
       "id": "web-3c2093669cd554e",
@@ -2757,14 +2120,16 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.51874167,
       "lon": -9.01401667,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2020/01/caminhada-vale-alambre-arrabida-caminhando-1.jpg"
     },
     {
       "id": "web-686caa51525011f",
@@ -2784,9 +2149,11 @@
       "difficulty": 3,
       "description": "Venha descobrir a magia do Natal na Aldeia da Cabeça.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://maistrilhos.pt/images/servicos/das-levadas-de-loriga-ate-a-aldeia-de-natal.jpg"
     },
     {
       "id": "web-97e77f18936cb39",
@@ -2806,9 +2173,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2021/09/DSCF6136_Site-e1632813036567.jpg"
     },
     {
       "id": "web-f33b45b96c5200f",
@@ -2828,9 +2197,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2024/01/IMG_8753-e1704481596975.jpg"
     },
     {
       "id": "web-769f1510979b69d",
@@ -2850,10 +2221,12 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "multiDay": true
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "multiDay": true,
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2023/02/CascataSerra-e1675864359317.jpg"
     },
     {
       "id": "web-5b3e8b4f46c8807",
@@ -2873,9 +2246,11 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/PXL_20250301_160347514_Site-e1795168706790.jpg"
     },
     {
       "id": "web-bd34763806e199a",
@@ -2895,9 +2270,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/DSC08218_Site-e1795188326242.jpg"
     },
     {
       "id": "web-6df49d4e48c7afe",
@@ -2917,9 +2294,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2026/10/IMG_2685-e1792601522566.jpg"
     },
     {
       "id": "web-87d82c1371c0c19",
@@ -2939,9 +2318,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2026/10/image00001-1024x768.png"
     },
     {
       "id": "web-d602551364d5681",
@@ -2962,10 +2343,12 @@
       "description": "Uma caminhada pelos caminhos esquecidos das Minas da Borralha, onde a natureza se cruza com as ruínas e as memórias de um passado mineiro. Uma viagem pela…",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.trekkin.pt/app-upload/uploads/images/img_1794942056_2286.jpeg"
     },
     {
       "id": "web-d5a931a8bf2bd68",
@@ -2986,13 +2369,15 @@
       "description": "Desta vez, a Trekking Roots propõe uma experiência diferente do habitual, com uma visita à encantadora aldeia de Cabeça...",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 40.327643,
       "lon": -7.68821,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://trekkingroots.pt/assets/images/caminhadas/6aed196f0aef4.jpg"
     },
     {
       "id": "web-60185c9cda81f93",
@@ -3014,14 +2399,16 @@
       "tag": "Caminhada",
       "endTime": "20:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.70760278,
       "lon": -9.13628333,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2018/09/caminhada-luzes-natal-lisboa-caminhando16.jpg"
     },
     {
       "id": "web-ca8ccd4d269db92",
@@ -3041,9 +2428,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2019/11/IMG_1954-e1573484251811.jpg"
     },
     {
       "id": "web-0bdb7f6db740f11",
@@ -3063,9 +2452,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205859/1.700x700.jpg"
     },
     {
       "id": "web-5df1aac151a4937",
@@ -3085,9 +2476,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205789/panoramica_para_o_site.700x700.jpg"
     },
     {
       "id": "web-c2196f691755a43",
@@ -3107,9 +2500,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205131/francisconogueiraal_a-maat10457.700x700.jpg"
     },
     {
       "id": "web-9e8f169ed337175",
@@ -3129,9 +2524,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/204469/capa.700x700.jpeg"
     },
     {
       "id": "web-4e8a9a24e7291e5",
@@ -3151,12 +2548,14 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "lat": 39.41113889,
       "lon": -8.65266667,
-      "verified": true
+      "verified": true,
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205671/img_20210104_125651-min.700x700.jpg"
     },
     {
       "id": "web-f575b1e3625e906",
@@ -3178,12 +2577,14 @@
       "tag": "Caminhada",
       "endDate": "2026-12-20",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "lat": 39.52116389,
       "lon": -8.60548889,
-      "verified": true
+      "verified": true,
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205424/01-1.700x700.jpg"
     },
     {
       "id": "web-190d9dba9cc14ec",
@@ -3203,9 +2604,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205297/caminheiros_sintra_luzes_natal.700x700.jpg"
     },
     {
       "id": "web-c3b2594f18cfb64",
@@ -3225,9 +2628,11 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/204953/convento-da-arrabida.700x700.jpg"
     },
     {
       "id": "web-71722919ca3b638",
@@ -3247,34 +2652,14 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "lat": 38.79019444,
       "lon": -9.37991667,
-      "verified": true
-    },
-    {
-      "id": "web-247cb86e256c7ae",
-      "title": "Em busca dos Esquilos de Monsanto",
-      "date": "2026-12-20",
-      "organizer": "GreenTrekker",
-      "url": "https://www.greentrekker.pt/agenda/em-busca-dos-esquilos-de-monsanto-concelho-de-lisboa-19",
-      "town": "Por confirmar",
-      "start": "Largo São Domingos de Benfica 01, 1500-554 Lisboa (Em frente ao palácio Marquês de Fronteira )",
-      "region": "",
-      "area": "",
-      "time": "09:00",
-      "km": 7.0,
-      "gain": null,
-      "duration": 3.5,
-      "price": 15.0,
-      "difficulty": 1,
-      "description": "Consultar os detalhes na página do organizador.",
-      "tag": "Caminhada",
-      "last_seen_at": "2026-12-04",
-      "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-04T14:47:09+00:00"
+      "verified": true,
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/174169/one-day-in-sintra-itinerary_1.700x700.jpg"
     },
     {
       "id": "web-9b3eef4dcd0dab9",
@@ -3296,13 +2681,15 @@
       "tag": "Caminhada",
       "endTime": "13:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76473056,
       "lon": -9.42145278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2017/11/caminhada-trilho-do-monge-serra-sintra-caminhando-17.jpg"
     },
     {
       "id": "web-704dfc437ecd4cc",
@@ -3324,14 +2711,16 @@
       "tag": "Caminhada",
       "endTime": "13:45",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.73636111,
       "lon": -9.17251667,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06",
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2021/05/caminhada-monsanto-montes-claros-caminhando-13.jpg"
     },
     {
       "id": "web-9908d2f2a6d5e47",
@@ -3340,7 +2729,7 @@
       "organizer": "Caminhando.pt",
       "url": "https://caminhando.pt/eventos/caminhando-no-trilho-do-cristo-rei",
       "town": "Por confirmar",
-      "start": "Rua do Ginjal (Junto ao Cais Marítimo – partida e chegada dos Barcos)",
+      "start": "Rua do Ginjal (Junto ao Cais Marítimo – partida e chegada dos Barcos) Tipo Evento",
       "region": "",
       "area": "",
       "time": "09:30",
@@ -3353,12 +2742,13 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05",
-      "verified": false
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "verified": false,
+      "image_checked_at": "2026-12-06",
+      "image": "https://caminhando.pt/wp-content/uploads/2017/12/caminhada-cristo-rei-almada-1.jpg"
     },
     {
       "id": "web-7039392f573558f",
@@ -3378,9 +2768,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Montanhas do Norte",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://montanhasdonorte.pt/wp-content/uploads/2025/01/DSC_0264.jpg"
     },
     {
       "id": "web-769fc4a1188813d",
@@ -3400,9 +2792,11 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2026/11/Piquenique-de-Natal-no-Jardim-ensolarado-1024x576.png"
     },
     {
       "id": "web-219c07947201f00",
@@ -3423,13 +2817,15 @@
       "description": "Em dezembro, vamos até à Serra da Lousã para descobrir alguns dos seus recantos mais encantadores, numa caminhada que junta natureza, tradição e o espírito especial da época natalícia...",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 40.104911,
       "lon": -8.250833,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://trekkingroots.pt/assets/images/caminhadas/6aed2c5f884f3.jpg"
     },
     {
       "id": "web-de713ddc6493ff5",
@@ -3455,9 +2851,11 @@
       "lon": -9.259927,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.caminhadassmile.pt/wp-content/uploads/2025/01/Quinta-Fonteireira.jpg"
     },
     {
       "id": "web-7795cc3da02bc0a",
@@ -3477,9 +2875,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2021/01/IMG_2220_SITE-e1652379559556.jpg"
     },
     {
       "id": "web-fac404aac85cb13",
@@ -3499,9 +2899,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2019/03/IMG_6128´-e1552590446501.jpg"
     },
     {
       "id": "web-924c82ca947da7b",
@@ -3521,9 +2923,11 @@
       "difficulty": 1,
       "description": "Venha passar um dia diferente com a família +Trilhos...",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://maistrilhos.pt/images/servicos/convivio-de-natal-2026.jpg"
     },
     {
       "id": "web-84e70d986fe64db",
@@ -3544,10 +2948,10 @@
       "description": "Uma aventura pelas alturas da Serra de Louredo, entre trilhos de montanha, miradouros naturais e baloiços suspensos sobre paisagens de cortar a respiração.…",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-fd2ea5b2ddb29f5",
@@ -3567,9 +2971,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.hikeland.pt/wp-content/uploads/2023/11/DSC04754_Site-e1701110538327.jpg"
     },
     {
       "id": "web-9aadc3ed86fa48f",
@@ -3589,9 +2995,11 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205770/aves_do_evoa_19.700x700.jpg"
     },
     {
       "id": "web-5b3cc5e570d305a",
@@ -3611,9 +3019,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205473/1000086410-1.700x700.jpg"
     },
     {
       "id": "web-afb9d464c98aa83",
@@ -3638,6 +3048,30 @@
       "last_confirmed_at": "2026-11-25T17:09:59+00:00"
     },
     {
+      "id": "web-247cb86e256c7ae",
+      "title": "Em busca dos Esquilos de Monsanto",
+      "date": "2026-12-20",
+      "organizer": "GreenTrekker",
+      "url": "https://www.greentrekker.pt/agenda/em-busca-dos-esquilos-de-monsanto-concelho-de-lisboa-19",
+      "town": "Por confirmar",
+      "start": "Largo São Domingos de Benfica 01, 1500-554 Lisboa (Em frente ao palácio Marquês de Fronteira )",
+      "region": "",
+      "area": "",
+      "time": "09:00",
+      "km": 7.0,
+      "gain": null,
+      "duration": 3.5,
+      "price": 15.0,
+      "difficulty": 1,
+      "description": "Consultar os detalhes na página do organizador.",
+      "tag": "Caminhada",
+      "last_seen_at": "2026-12-06",
+      "source_name": "GreenTrekker",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/204611/red-squirrel-flickr-tony-cox.700x700.jpg"
+    },
+    {
       "id": "web-ac18903e294911e",
       "title": "Pelo vale encantado da Ribeira da Cabrela -Odrinhas",
       "date": "2026-12-20",
@@ -3655,9 +3089,11 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205419/110225-1.700x700.jpg"
     },
     {
       "id": "web-28d6840b559dd72",
@@ -3677,9 +3113,11 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205568/img_6314-1.700x700.jpeg"
     },
     {
       "id": "web-787c74b9df18879",
@@ -3699,9 +3137,11 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/204407/17342985_10202868208581615_601296573323783893_n.700x700.jpg"
     },
     {
       "id": "web-d48196100567204",
@@ -3721,9 +3161,11 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "image_checked_at": "2026-12-06",
+      "image": "https://www.greentrekker.pt/site/assets/files/205209/photo-2020-01-11-17-53-49.700x700.jpg"
     },
     {
       "id": "web-f4d9a003ed8ca8c",
@@ -3767,9 +3209,9 @@
       "difficulty": null,
       "description": "Cada vez mais acções de reflorestação são uma resposta necessária a uma sociedade cada vez mais alheada da natureza. Dia 23 de Dezembro, em mais um Natal Ar Livre, as crianças vão poder explorar o pulmão lisboeta, brincar e oferecer à mãe natureza, uma prenda ",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "CAAL — Clube de Actividades de Ar Livre",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-c030c11c1749f09",
@@ -3789,9 +3231,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-3e38c919713d520",
@@ -3812,10 +3254,10 @@
       "description": "26 de Dezembro 8H00 15 km Dificuldade Difícil 25€ por pessoa",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-04e6dcbe0fb2fdd",
@@ -3836,9 +3278,9 @@
       "description": "Consultar informações e inscrições junto do organizador.",
       "tag": "Caminhada",
       "date_verified": "official_detail",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "RB Hiking & Trekking",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "lat": 41.80855556,
       "lon": -8.13108333,
       "gpsFromAnnouncement": true
@@ -3861,9 +3303,9 @@
       "difficulty": 4,
       "description": "A caminhada às Minas dos Carris leva-nos a percorrer o vale do rio Homem, rodeado de imponentes maciços graníticos, guardiões de quem lá passa.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Indoeu",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-e68ca94b3103922",
@@ -3883,9 +3325,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-fef7bc01fab7ae1",
@@ -3905,9 +3347,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6347cf01a8ca3b1",
@@ -3927,9 +3369,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-d219bda5da4e929",
@@ -3949,9 +3391,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-259462154139695",
@@ -3971,9 +3413,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-ac20311a3cc8576",
@@ -3993,9 +3435,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-1616e381933d4f6",
@@ -4016,10 +3458,10 @@
       "description": "27 de Dezembro ​ 08H30 10 km Dificuldade - Média 25 euros por pessoa",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-744452ea63f50c5",
@@ -4041,14 +3483,14 @@
       "tag": "Caminhada",
       "endTime": "15:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.43569167,
       "lon": -9.11545,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-6198b68da931570",
@@ -4068,9 +3510,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6333315606c472a",
@@ -4090,9 +3532,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-236b3638e7fa1f1",
@@ -4112,9 +3554,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-e755433cb3194f8",
@@ -4134,9 +3576,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-03a77995c5555fd",
@@ -4156,9 +3598,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-5122062d723f2fc",
@@ -4178,9 +3620,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-11a4ebf88f37e2c",
@@ -4200,9 +3642,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-f851993811da809",
@@ -4222,9 +3664,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-82e30cbf5bf7788",
@@ -4246,13 +3688,13 @@
       "tag": "Caminhada",
       "endTime": "13:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76473056,
       "lon": -9.42145278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-c284eb348a1070a",
@@ -4288,19 +3730,19 @@
       "start": "Hotel Rural Santo António Bairro de Santo António, 7340-041 Arronches, Portugal",
       "region": "",
       "area": "",
-      "time": "",
+      "time": "15:00",
       "km": 11.0,
       "gain": 50,
       "duration": 4.5,
-      "price": null,
+      "price": 550.0,
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "endDate": "2027-01-03",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-112938fddbb2cd1",
@@ -4312,19 +3754,19 @@
       "start": "Hotel do Parque Praça Galiza, 4900-476 Viana do Castelo",
       "region": "",
       "area": "",
-      "time": "",
+      "time": "15:00",
       "km": 10.0,
       "gain": 334,
       "duration": 4.0,
-      "price": null,
+      "price": 590.0,
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "endDate": "2027-01-03",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-e46670206b86423",
@@ -4346,13 +3788,13 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.86532778,
       "lon": -9.44996389,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-c3b90d9e46b2071",
@@ -4373,10 +3815,10 @@
       "description": "Minas das Sombras — Serra do Xurés Sábado, 2 de janeiro de 2027 14,50 km | +674 m | Percurso circular | Dificuldade: Difícil Horário: 08h30–17h00 Preço: Desde 30 € por pessoa Grupo: Máximo de 10 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-06e6e224d78b1b8",
@@ -4397,13 +3839,13 @@
       "description": "O trilho do Prado da Rocalva é uma excelente oportunidade para descobrir alguns dos cenários mais emblemáticos do Parque Nacional da Peneda-Gerês..",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.719795,
       "lon": -8.128454,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6adab1c8f76e657",
@@ -4423,9 +3865,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-74c4d43237da9fe",
@@ -4445,9 +3887,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-fc91e77790caf53",
@@ -4467,9 +3909,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-848d04f2d9633bc",
@@ -4490,10 +3932,10 @@
       "description": "Uma caminhada de 12,4 km com início na Adega Regional Nariz do Mundo, entre aldeias tradicionais, miradouros panorâmicos, património rural e recantos natur…",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-9baf844592f1ecf",
@@ -4505,7 +3947,7 @@
       "start": "Ulgueira ( Largo das Flores )",
       "region": "",
       "area": "",
-      "time": "",
+      "time": "10:00",
       "km": 10.0,
       "gain": null,
       "duration": 3.0,
@@ -4513,9 +3955,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-c13abc03ac36ede",
@@ -4536,10 +3978,10 @@
       "description": "Minas dos Carris — Serra do Gerês Domingo, 3 de janeiro de 2027 22,50 km | +800 m |Linear | Ida e volta | Dificuldade: Difícil Horário: 08h00–17h30 Preço: Desde 30 € por pessoa Grupo: Máximo 9 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-1c44ab4866d4344",
@@ -4559,9 +4001,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Montanhas do Norte",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-24bf69036b717ca",
@@ -4583,13 +4025,13 @@
       "tag": "Caminhada",
       "endTime": "14:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.47086667,
       "lon": -8.98796944,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-ff55df078a1eb32",
@@ -4610,13 +4052,13 @@
       "description": "No dia 1 de fevereiro de 2026, venha descobrir connosco um dos trilhos mais encantadores de Santo Tirso! Um percurso envolvente, onde o rio Leça serpenteia pelas margens e as imponentes quedas de Fervença oferecem cenários de cortar a respiração.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.305327,
       "lon": -8.45014,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-ba7a89fd3aced47",
@@ -4637,10 +4079,10 @@
       "description": "⚔️ A primeira conquista de 2027! Uma aventura épica que começa nas muralhas do Castelo de Montalegre e termina no cume da Serra do Larouco, a mais de 1.500…",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-99117c5168f82eb",
@@ -4660,9 +4102,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-7726639e6d2e7c5",
@@ -4682,9 +4124,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-ba4e7329d16ed23",
@@ -4704,9 +4146,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-2e69b7a9bf7aa88",
@@ -4728,13 +4170,13 @@
       "tag": "Caminhada",
       "endTime": "14:30",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.97548333,
       "lon": -8.97975556,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-10ac226048657fb",
@@ -4755,13 +4197,13 @@
       "description": "Esta é uma caminhada flash e desafiante até ao topo da Serra do Marão, pensada para quem procura aventura e a experiência única de caminhar em ambiente de inverno.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.258591,
       "lon": -7.859873,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-9e703f9fd3402b4",
@@ -4781,9 +4223,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-b762d649a328d52",
@@ -4803,9 +4245,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-fae12b8b73772aa",
@@ -4825,9 +4267,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-3f9a3bb6a09f158",
@@ -4847,9 +4289,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-0812e699ddd547d",
@@ -4869,9 +4311,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-8beb429281d34b4",
@@ -4891,9 +4333,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6316869f4f5c690",
@@ -4914,10 +4356,10 @@
       "description": "Domingo, 10 de janeiro de 2027 16,00 km | +1.013 m | Percurso circular | Dificuldade: Difícil Horário: 08h30–17h30 Preço: Desde 30 € por pessoa Grupo: Máximo de 10 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-80a1ba678d2b839",
@@ -4939,10 +4381,10 @@
       "tag": "Caminhada",
       "endTime": "14:00",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
       "gps_checked_at": "2026-12-02"
     },
     {
@@ -4964,13 +4406,13 @@
       "description": "Os Trilhos de Quintandona, em Penafiel, convidam à descoberta de uma das aldeias rurais mais características do concelho, onde a arquitetura tradicional em xisto e granito preserva a identidade e as memórias de outros tempos.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.133144379,
       "lon": -8.377904892,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-088bab51edeecfc",
@@ -4996,9 +4438,9 @@
       "lon": -8.4894,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-d2571f4bb179898",
@@ -5018,9 +4460,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-d7a8cf412abbd95",
@@ -5040,9 +4482,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-3125fce8f3ce14a",
@@ -5062,9 +4504,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-12e29f33944848d",
@@ -5084,9 +4526,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-55bb9054bf51d88",
@@ -5106,9 +4548,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-4bffbc456a993c3",
@@ -5128,9 +4570,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-56e4397243c1465",
@@ -5152,9 +4594,9 @@
       "tag": "Caminhada",
       "endDate": "2027-01-17",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-14e01463cb39e8c",
@@ -5175,13 +4617,13 @@
       "description": "No dia 16 de janeiro de 2027, a Trekking Roots convida-te a descobrir um dos lugares mais emblemáticos e remotos da Serra do Gerês: as Minas dos Carris.",
       "tag": "Caminhada",
       "status": "Esgotado",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.808373,
       "lon": -8.130603,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-5c6c840bd17dbd6",
@@ -5201,9 +4643,9 @@
       "difficulty": 3,
       "description": "Descubra a beleza imponente da Serra da Cabreira",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-38417b545119949",
@@ -5223,9 +4665,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6e21a148bcbac71",
@@ -5245,9 +4687,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6ab2d30ab8c6846",
@@ -5267,9 +4709,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-30bd223e6a8cfd3",
@@ -5289,9 +4731,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-8a6ca4592179c71",
@@ -5311,9 +4753,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6ce28fbfd8cde8f",
@@ -5334,13 +4776,13 @@
       "description": "Prepare-se para uma experiência inesquecível na Serra do Marão! A caminhada começa no Pico 960, onde poderá desfrutar de vistas amplas e inspiradoras",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 41.27712,
       "lon": -7.947291,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekking Roots",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-c66dd3f8cd73dc4",
@@ -5360,9 +4802,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-7f2e06dacdbd54f",
@@ -5383,10 +4825,10 @@
       "description": "Uma caminhada entre florestas, caminhos antigos e paisagens graníticas, explorando os recantos menos conhecidos da serra.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-d08b13da2fbba04",
@@ -5406,9 +4848,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-8ec8880286bc0b8",
@@ -5428,9 +4870,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-bef8498770555bf",
@@ -5450,9 +4892,9 @@
       "difficulty": 3,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-71917f215a6ec86",
@@ -5472,9 +4914,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-d8a48ac9ffaa6e6",
@@ -5494,9 +4936,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-a45536cfb7fcc8d",
@@ -5520,13 +4962,13 @@
       "multiDay": true,
       "endDate": "2027-01-24",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-46e7ef2e907e1a1",
@@ -5550,14 +4992,14 @@
       "multiDay": true,
       "endDate": "2027-01-24",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-5b4218700508ce0",
@@ -5577,9 +5019,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-24661e922827f33",
@@ -5600,10 +5042,37 @@
       "description": "Ermida — Cascatas e Miradouros da Serra do Gerês Sábado, 23 de janeiro de 2027 11,74 km | +489 m | Percurso circular | Dificuldade: Moderada Horário: 09h00–16h30 Preço: Desde 30 € por pessoa Grupo: Máximo de 10 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
+    },
+    {
+      "id": "web-bbfd8722953d74b",
+      "title": "Prados da Messe",
+      "date": "2027-01-23",
+      "organizer": "Trekking Roots",
+      "url": "https://trekkingroots.pt/caminhada/prados-da-messe",
+      "town": "Leonte",
+      "start": "Leonte",
+      "region": "",
+      "area": "",
+      "time": "09:00",
+      "km": 16.0,
+      "gain": null,
+      "duration": null,
+      "price": 20.0,
+      "difficulty": 3,
+      "description": "Esta é uma caminhada circular de grau de dificuldade Desafiante, ideal para quem procura superar limites, explorar zonas menos frequentadas e viver o Gerês em estado puro...",
+      "tag": "Caminhada",
+      "status": "",
+      "status_checked_at": "2026-12-06",
+      "lat": 41.767266,
+      "lon": -8.14688,
+      "verified": true,
+      "last_seen_at": "2026-12-06",
+      "source_name": "Trekking Roots",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-1020fb322797c6d",
@@ -5623,9 +5092,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-63544189478c4dc",
@@ -5645,9 +5114,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-bc87ded67d39da4",
@@ -5667,9 +5136,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-350c5b216e1628c",
@@ -5689,9 +5158,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-a0572266764bf12",
@@ -5717,9 +5186,9 @@
       "lon": -8.130879,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-577abddb5958610",
@@ -5739,9 +5208,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-f5e02085d196470",
@@ -5761,9 +5230,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-0568c988939f7ac",
@@ -5783,9 +5252,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-7454d440c84a1cc",
@@ -5805,9 +5274,9 @@
       "difficulty": 5,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-3997052e9e9da3f",
@@ -5827,9 +5296,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6e845f07497843c",
@@ -5851,9 +5320,9 @@
       "tag": "Caminhada",
       "endDate": "2027-01-31",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-cffabb4a1b74a4c",
@@ -5877,14 +5346,14 @@
       "multiDay": true,
       "endDate": "2027-01-31",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-edd55df11ff4fb0",
@@ -5904,9 +5373,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-f509bb7d0b79463",
@@ -5927,10 +5396,10 @@
       "description": "4 de Maio de 2025 - ​ 8 km Dificuldade - Média/Fácil 25 euros por pessoa",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-2b74d551ab3bce2",
@@ -5950,9 +5419,9 @@
       "difficulty": 4,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-23548ada06f30be",
@@ -5972,9 +5441,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-198881cc94c93cb",
@@ -5994,9 +5463,9 @@
       "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hike Land",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-b85902685db4700",
@@ -6005,20 +5474,20 @@
       "organizer": "Mais Trilhos",
       "url": "https://maistrilhos.pt/caminhadas/varandas-da-freita",
       "town": "Por confirmar",
-      "start": "Por confirmar",
+      "start": "Junto ao restaurante \"Mira Freita\", Felgueira, Vale de Cambra",
       "region": "",
       "area": "",
       "time": "10:00",
       "km": 10.0,
       "gain": 380,
-      "duration": null,
+      "duration": 5.0,
       "price": 15.0,
-      "difficulty": null,
+      "difficulty": 2,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Mais Trilhos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-439730cf66c7fa3",
@@ -6038,9 +5507,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-696892adcb0d6aa",
@@ -6060,9 +5529,9 @@
       "difficulty": 1,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-735963b2c35584a",
@@ -6082,9 +5551,9 @@
       "difficulty": null,
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-171a55fc41ea557",
@@ -6108,14 +5577,14 @@
       "multiDay": true,
       "endDate": "2027-02-09",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-889ad6c48a48d92",
@@ -6139,14 +5608,14 @@
       "multiDay": true,
       "endDate": "2027-02-09",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-4ebddf5eaf2e14e",
@@ -6170,14 +5639,14 @@
       "multiDay": true,
       "endDate": "2027-02-09",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-302e3e3554328e5",
@@ -6198,10 +5667,10 @@
       "description": "Sábado, 6 de fevereiro de 2027 10 km | +644 m Percurso circular | Dificuldade: Moderada/Fáci Horário: 09h30–17h00 Preço: Desde 30 € por pessoa Grupo: Máximo de 10 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-01f4702704d0500",
@@ -6223,9 +5692,9 @@
       "tag": "Caminhada",
       "endDate": "2027-02-09",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-e4ab3d15999022c",
@@ -6247,9 +5716,9 @@
       "tag": "Caminhada",
       "endDate": "2027-02-09",
       "multiDay": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-e23f7ba5884c843",
@@ -6270,10 +5739,10 @@
       "description": "Ascensão pelas encostas de uma das serras menos exploradas do Barroso, entre paisagens agrestes e horizontes imensos.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-2c6d3b909acae11",
@@ -6294,10 +5763,10 @@
       "description": "Travessia da Serra do Gerês — PNPG Sábado, 13 de fevereiro de 2027 24 km | +933 m | −1.282 m Travessia linear | Dificuldade: Difícil/Muito Difícil Horário: 07h00–17h30 Encontro: Portela do Homem, às 07h00 Início da caminhada: Pitões das Júnias, após transfer i",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-97974a8e51d3d99",
@@ -6319,9 +5788,9 @@
       "tag": "Caminhada",
       "endDate": "2027-02-21",
       "multiDay": true,
-      "last_seen_at": "2026-11-17",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-11-17T15:56:50+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-cc0024c0aa7c187",
@@ -6345,14 +5814,14 @@
       "multiDay": true,
       "endDate": "2027-02-21",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-e6451e69d6fd6c5",
@@ -6376,14 +5845,14 @@
       "multiDay": true,
       "endDate": "2027-02-21",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-cb5ca5e85b3c1de",
@@ -6404,10 +5873,10 @@
       "description": "Sábado, 20 de fevereiro de 2027 12,5 km | +578 m Percurso circular | Dificuldade: Moderada Horário: 10h00–16h30 Preço: Desde 30 € por pessoa Grupo: Máximo de 10 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6c491df97beebf9",
@@ -6433,9 +5902,9 @@
       "lon": -8.8415709,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-86c0f54c5efbb40",
@@ -6456,10 +5925,10 @@
       "description": "Uma viagem pela história, entre monumentos megalíticos, antigos caminhos e vestígios de comunidades pré-históricas.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-2242d6f9b3b20fb",
@@ -6481,9 +5950,9 @@
       "tag": "Caminhada",
       "endDate": "2027-02-28",
       "multiDay": true,
-      "last_seen_at": "2026-11-17",
+      "last_seen_at": "2026-12-06",
       "source_name": "GreenTrekker",
-      "last_confirmed_at": "2026-11-17T15:56:50+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-9582394ffb68417",
@@ -6534,10 +6003,10 @@
       "endDate": "2027-02-28",
       "multiDay": true,
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-d64f444f43d9568",
@@ -6558,10 +6027,34 @@
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trilhos Nocturnos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
+    },
+    {
+      "id": "web-0739a351f1c1e5c",
+      "title": "Pelos Trilhos da Costa Vicentina: Odeceixe - Aljezur - Arrifana",
+      "date": "2027-03-05",
+      "organizer": "GreenTrekker",
+      "url": "https://www.greentrekker.pt/agenda/pelos-trilhos-da-costa-vicentina-odeceixe-aljezur-arrifana-6",
+      "town": "Por confirmar",
+      "start": "Hotel Vale Da Telha, Urbanização Vale da Telha, 8670-156 Aljezur",
+      "region": "",
+      "area": "",
+      "time": "",
+      "km": 21.0,
+      "gain": null,
+      "duration": 7.0,
+      "price": 260.0,
+      "difficulty": 3,
+      "description": "Consultar os detalhes na página do organizador.",
+      "tag": "Caminhada",
+      "endDate": "2027-03-07",
+      "multiDay": true,
+      "last_seen_at": "2026-12-06",
+      "source_name": "GreenTrekker",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-17660932d21113f",
@@ -6585,14 +6078,14 @@
       "multiDay": true,
       "endDate": "2027-03-07",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-bb07eeff817bba1",
@@ -6613,10 +6106,10 @@
       "description": "Sábado, 6 de março de 2027 Percurso linear (ida e volta) — 24 km Desnível positivo +1 090 m Dificuldade: Difícil/Muito Difícil 08h00 Desde 30 € por pessoa Grupo: Máximo de 9 participantes",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-321f69e24981f0e",
@@ -6637,10 +6130,41 @@
       "description": "Uma aventura entre levadas, ribeiros, moinhos e caminhos rurais que revelam a ligação das comunidades serranas à água.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
+    },
+    {
+      "id": "web-0b8065d97ae72ea",
+      "title": "Destaque Caminhando nas Cascatas de Sevilha e Trilho dos Gaios",
+      "date": "2027-03-13",
+      "organizer": "Caminhando.pt",
+      "url": "https://caminhando.pt/eventos/caminhando-nas-cascatas-de-sevilha-e-trilho-dos-gaios",
+      "town": "Por confirmar",
+      "start": "Terminal Rodoviário Junto à Estação do Oriente (PERTO DO AKI)",
+      "region": "",
+      "area": "",
+      "time": "07:00",
+      "km": null,
+      "gain": null,
+      "duration": null,
+      "price": 190.0,
+      "difficulty": 1,
+      "description": "Esta proposta de atividade visa proporcionar um fim-de-semana onde a tranquilidade e a beleza da zona de Tábua vão estar sempre presentes, seja pela qualidade dos percursos escolhidos, seja pela natureza envolvente e pelas magnificas paisagens sobre o rio Mond",
+      "tag": "Caminhada",
+      "endTime": "19:30",
+      "multiDay": true,
+      "endDate": "2027-03-14",
+      "status": "",
+      "status_checked_at": "2026-12-06",
+      "lat": 38.76750556,
+      "lon": -9.10195278,
+      "verified": true,
+      "last_seen_at": "2026-12-06",
+      "source_name": "Caminhando.pt",
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-f495562e32108a2",
@@ -6666,9 +6190,9 @@
       "lon": -9.030149,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-298a8d27324dbb5",
@@ -6692,14 +6216,14 @@
       "multiDay": true,
       "endDate": "2027-03-21",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-633d5b610246db0",
@@ -6725,9 +6249,9 @@
       "lon": -9.031,
       "verified": true,
       "gpsFromAnnouncement": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-a2dda998669b33b",
@@ -6748,10 +6272,10 @@
       "description": "Uma travessia pelos caminhos ancestrais de pastoreio, descobrindo as aldeias sazonais e a vida tradicional da montanha.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trekkin",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-1af1fe1802db7a3",
@@ -6772,10 +6296,10 @@
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trilhos Nocturnos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-6a1ae771db87117",
@@ -6799,14 +6323,14 @@
       "multiDay": true,
       "endDate": "2027-03-28",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00",
-      "gps_checked_at": "2026-12-05"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00",
+      "gps_checked_at": "2026-12-06"
     },
     {
       "id": "web-316d30ff679c1e0",
@@ -6829,10 +6353,10 @@
       "endDate": "2027-03-27",
       "multiDay": true,
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Hiking Around Adventures",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-bb07d62025a27e0",
@@ -6856,13 +6380,13 @@
       "multiDay": true,
       "endDate": "2027-04-11",
       "status": "",
-      "status_checked_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
       "lat": 38.76750556,
       "lon": -9.10195278,
       "verified": true,
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhando.pt",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-0451b9b48c4a6ec",
@@ -6883,10 +6407,10 @@
       "description": "Consultar os detalhes na página do organizador.",
       "tag": "Caminhada",
       "status": "",
-      "status_checked_at": "2026-12-05",
-      "last_seen_at": "2026-12-05",
+      "status_checked_at": "2026-12-06",
+      "last_seen_at": "2026-12-06",
       "source_name": "Trilhos Nocturnos",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     },
     {
       "id": "web-b0a2ee55c8853c7",
@@ -6933,9 +6457,9 @@
       "date_verified": "official_detail",
       "multiDay": true,
       "endDate": "2027-04-25",
-      "last_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-06",
       "source_name": "Caminhadas Smile",
-      "last_confirmed_at": "2026-12-05T15:37:07+00:00"
+      "last_confirmed_at": "2026-12-06T15:38:18+00:00"
     }
   ]
 }
