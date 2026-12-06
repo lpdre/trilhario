@@ -46,6 +46,24 @@ class CatalogoUnico(unittest.TestCase):
         self.assertAlmostEqual(mina['lon'], -8.13108333)
         self.assertTrue(mina['gpsFromAnnouncement'])
 
+    def test_prados_da_messe_marca_apenas_a_data_sem_confirmacao(self):
+        actual = load_registry()
+        _, corrections, _ = integrate([], actual, today=date(2026, 12, 6))
+        org = 'RB Hiking & Trekking'
+        slug = 'trekking-aos-prados-da-messe-e-alto-do-borrageiro-serra-do-geres-dezembro-26'
+        fields = corrections[(org, slug, '2026-12-07')]
+        self.assertEqual(set(fields), {'title', 'date_verified'})
+        self.assertEqual(fields['date_verified'], 'unconfirmed')
+        self.assertIn('Data por confirmar', fields['title'])
+        self.assertNotIn((org, slug, '2026-12-12'), corrections)
+        catalog = json.loads((ROOT / 'eventos.json').read_text(encoding='utf-8'))
+        published = [e for e in catalog['events'] if e['id'] == 'web-394784ddc352401']
+        # A recolha pode já ter removido este evento entretanto.
+        for e in published:
+            self.assertEqual(e['date'], '2026-12-07')
+            self.assertEqual(e['time'], '08:30')
+            self.assertEqual({k: e[k] for k in fields}, fields)
+
     def test_erro_se_registo_ausente(self):
         with self.assertRaises(FileNotFoundError):
             load_registry(ROOT / 'excepcoes_nao_existe.json')
