@@ -75,386 +75,6 @@
     ]
   },
   "locations": {
-    "38.92623,-9.23530": {
-      "routes": {
-        "aveiro": {
-          "km": 228.3,
-          "minutes": 151,
-          "updated": "2026-12-02"
-        },
-        "beja": {
-          "km": 194.5,
-          "minutes": 142,
-          "updated": "2026-12-02"
-        },
-        "braga": {
-          "km": 346.0,
-          "minutes": 227,
-          "updated": "2026-12-02"
-        },
-        "braganca": {
-          "km": 473.0,
-          "minutes": 320,
-          "updated": "2026-12-02"
-        },
-        "castelo branco": {
-          "km": 229.9,
-          "minutes": 151,
-          "updated": "2026-12-02"
-        },
-        "coimbra": {
-          "km": 194.4,
-          "minutes": 130,
-          "updated": "2026-12-02"
-        },
-        "evora": {
-          "km": 149.7,
-          "minutes": 107,
-          "updated": "2026-12-02"
-        },
-        "faro": {
-          "km": 294.9,
-          "minutes": 197,
-          "updated": "2026-12-02"
-        },
-        "guarda": {
-          "km": 323.8,
-          "minutes": 210,
-          "updated": "2026-12-02"
-        },
-        "leiria": {
-          "km": 119.3,
-          "minutes": 81,
-          "updated": "2026-12-02"
-        },
-        "lisboa": {
-          "km": 30.1,
-          "minutes": 30,
-          "updated": "2026-12-02"
-        },
-        "portalegre": {
-          "km": 235.4,
-          "minutes": 160,
-          "updated": "2026-12-02"
-        },
-        "porto": {
-          "km": 295.2,
-          "minutes": 193,
-          "updated": "2026-12-02"
-        },
-        "santarem": {
-          "km": 86.0,
-          "minutes": 61,
-          "updated": "2026-12-02"
-        },
-        "setubal": {
-          "km": 66.8,
-          "minutes": 50,
-          "updated": "2026-12-02"
-        },
-        "viana do castelo": {
-          "km": 366.5,
-          "minutes": 242,
-          "updated": "2026-12-02"
-        },
-        "vila real": {
-          "km": 379.4,
-          "minutes": 250,
-          "updated": "2026-12-02"
-        },
-        "viseu": {
-          "km": 277.7,
-          "minutes": 193,
-          "updated": "2026-12-02"
-        }
-      },
-      "failures": {}
-    },
-    "38.76754,-9.39682": {
-      "routes": {
-        "aveiro": {
-          "km": 260.1,
-          "minutes": 178,
-          "updated": "2026-11-10"
-        },
-        "beja": {
-          "km": 198.7,
-          "minutes": 148,
-          "updated": "2026-11-10"
-        },
-        "braga": {
-          "km": 388.4,
-          "minutes": 254,
-          "updated": "2026-11-10"
-        },
-        "braganca": {
-          "km": 510.5,
-          "minutes": 343,
-          "updated": "2026-11-10"
-        },
-        "castelo branco": {
-          "km": 249.5,
-          "minutes": 164,
-          "updated": "2026-11-10"
-        },
-        "coimbra": {
-          "km": 231.9,
-          "minutes": 154,
-          "updated": "2026-11-10"
-        },
-        "evora": {
-          "km": 153.9,
-          "minutes": 114,
-          "updated": "2026-11-10"
-        },
-        "faro": {
-          "km": 299.1,
-          "minutes": 203,
-          "updated": "2026-11-10"
-        },
-        "guarda": {
-          "km": 343.4,
-          "minutes": 224,
-          "updated": "2026-11-10"
-        },
-        "leiria": {
-          "km": 151.1,
-          "minutes": 108,
-          "updated": "2026-11-10"
-        },
-        "lisboa": {
-          "km": 28.8,
-          "minutes": 27,
-          "updated": "2026-11-10"
-        },
-        "portalegre": {
-          "km": 255.0,
-          "minutes": 173,
-          "updated": "2026-11-10"
-        },
-        "porto": {
-          "km": 337.6,
-          "minutes": 220,
-          "updated": "2026-11-10"
-        },
-        "santarem": {
-          "km": 105.7,
-          "minutes": 75,
-          "updated": "2026-11-10"
-        },
-        "setubal": {
-          "km": 70.7,
-          "minutes": 58,
-          "updated": "2026-11-10"
-        },
-        "viana do castelo": {
-          "km": 409.0,
-          "minutes": 269,
-          "updated": "2026-11-10"
-        },
-        "vila real": {
-          "km": 421.8,
-          "minutes": 277,
-          "updated": "2026-11-10"
-        },
-        "viseu": {
-          "km": 315.2,
-          "minutes": 217,
-          "updated": "2026-11-10"
-        }
-      },
-      "failures": {}
-    },
-    "38.79186,-9.41919": {
-      "routes": {
-        "aveiro": {
-          "km": 261.4,
-          "minutes": 182,
-          "updated": "2026-12-02"
-        },
-        "beja": {
-          "km": 205.5,
-          "minutes": 156,
-          "updated": "2026-12-02"
-        },
-        "braga": {
-          "km": 389.8,
-          "minutes": 259,
-          "updated": "2026-12-02"
-        },
-        "braganca": {
-          "km": 511.9,
-          "minutes": 348,
-          "updated": "2026-12-02"
-        },
-        "castelo branco": {
-          "km": 250.9,
-          "minutes": 168,
-          "updated": "2026-12-02"
-        },
-        "coimbra": {
-          "km": 233.3,
-          "minutes": 158,
-          "updated": "2026-12-02"
-        },
-        "evora": {
-          "km": 160.7,
-          "minutes": 122,
-          "updated": "2026-12-02"
-        },
-        "faro": {
-          "km": 306.0,
-          "minutes": 212,
-          "updated": "2026-12-02"
-        },
-        "guarda": {
-          "km": 344.8,
-          "minutes": 228,
-          "updated": "2026-12-02"
-        },
-        "leiria": {
-          "km": 152.5,
-          "minutes": 112,
-          "updated": "2026-12-02"
-        },
-        "lisboa": {
-          "km": 35.7,
-          "minutes": 35,
-          "updated": "2026-12-02"
-        },
-        "portalegre": {
-          "km": 256.4,
-          "minutes": 177,
-          "updated": "2026-12-02"
-        },
-        "porto": {
-          "km": 339.0,
-          "minutes": 224,
-          "updated": "2026-12-02"
-        },
-        "santarem": {
-          "km": 107.1,
-          "minutes": 79,
-          "updated": "2026-12-02"
-        },
-        "setubal": {
-          "km": 77.5,
-          "minutes": 67,
-          "updated": "2026-12-02"
-        },
-        "viana do castelo": {
-          "km": 410.4,
-          "minutes": 273,
-          "updated": "2026-12-02"
-        },
-        "vila real": {
-          "km": 423.2,
-          "minutes": 281,
-          "updated": "2026-12-02"
-        },
-        "viseu": {
-          "km": 316.6,
-          "minutes": 221,
-          "updated": "2026-12-02"
-        }
-      },
-      "failures": {}
-    },
-    "41.28996,-7.98594": {
-      "routes": {
-        "aveiro": {
-          "km": 132.0,
-          "minutes": 98,
-          "updated": "2026-11-06"
-        },
-        "beja": {
-          "km": 509.8,
-          "minutes": 342,
-          "updated": "2026-11-06"
-        },
-        "braga": {
-          "km": 79.7,
-          "minutes": 59,
-          "updated": "2026-11-06"
-        },
-        "braganca": {
-          "km": 146.5,
-          "minutes": 103,
-          "updated": "2026-11-06"
-        },
-        "castelo branco": {
-          "km": 289.3,
-          "minutes": 205,
-          "updated": "2026-11-06"
-        },
-        "coimbra": {
-          "km": 179.6,
-          "minutes": 125,
-          "updated": "2026-11-06"
-        },
-        "evora": {
-          "km": 464.7,
-          "minutes": 307,
-          "updated": "2026-11-06"
-        },
-        "faro": {
-          "km": 610.3,
-          "minutes": 397,
-          "updated": "2026-11-06"
-        },
-        "guarda": {
-          "km": 195.6,
-          "minutes": 147,
-          "updated": "2026-11-06"
-        },
-        "leiria": {
-          "km": 240.1,
-          "minutes": 162,
-          "updated": "2026-11-06"
-        },
-        "lisboa": {
-          "km": 371.6,
-          "minutes": 247,
-          "updated": "2026-11-06"
-        },
-        "portalegre": {
-          "km": 349.3,
-          "minutes": 254,
-          "updated": "2026-11-06"
-        },
-        "porto": {
-          "km": 68.6,
-          "minutes": 52,
-          "updated": "2026-11-06"
-        },
-        "santarem": {
-          "km": 302.7,
-          "minutes": 201,
-          "updated": "2026-11-06"
-        },
-        "setubal": {
-          "km": 405.3,
-          "minutes": 266,
-          "updated": "2026-11-06"
-        },
-        "viana do castelo": {
-          "km": 134.7,
-          "minutes": 95,
-          "updated": "2026-11-06"
-        },
-        "vila real": {
-          "km": 30.5,
-          "minutes": 29,
-          "updated": "2026-11-06"
-        },
-        "viseu": {
-          "km": 120.2,
-          "minutes": 89,
-          "updated": "2026-11-06"
-        }
-      },
-      "failures": {}
-    },
     "38.84030,-9.46063": {
       "routes": {
         "aveiro": {
@@ -645,6 +265,101 @@
       },
       "failures": {}
     },
+    "38.79186,-9.41919": {
+      "routes": {
+        "aveiro": {
+          "km": 261.4,
+          "minutes": 182,
+          "updated": "2026-12-02"
+        },
+        "beja": {
+          "km": 205.5,
+          "minutes": 156,
+          "updated": "2026-12-02"
+        },
+        "braga": {
+          "km": 389.8,
+          "minutes": 259,
+          "updated": "2026-12-02"
+        },
+        "braganca": {
+          "km": 511.9,
+          "minutes": 348,
+          "updated": "2026-12-02"
+        },
+        "castelo branco": {
+          "km": 250.9,
+          "minutes": 168,
+          "updated": "2026-12-02"
+        },
+        "coimbra": {
+          "km": 233.3,
+          "minutes": 158,
+          "updated": "2026-12-02"
+        },
+        "evora": {
+          "km": 160.7,
+          "minutes": 122,
+          "updated": "2026-12-02"
+        },
+        "faro": {
+          "km": 306.0,
+          "minutes": 212,
+          "updated": "2026-12-02"
+        },
+        "guarda": {
+          "km": 344.8,
+          "minutes": 228,
+          "updated": "2026-12-02"
+        },
+        "leiria": {
+          "km": 152.5,
+          "minutes": 112,
+          "updated": "2026-12-02"
+        },
+        "lisboa": {
+          "km": 35.7,
+          "minutes": 35,
+          "updated": "2026-12-02"
+        },
+        "portalegre": {
+          "km": 256.4,
+          "minutes": 177,
+          "updated": "2026-12-02"
+        },
+        "porto": {
+          "km": 339.0,
+          "minutes": 224,
+          "updated": "2026-12-02"
+        },
+        "santarem": {
+          "km": 107.1,
+          "minutes": 79,
+          "updated": "2026-12-02"
+        },
+        "setubal": {
+          "km": 77.5,
+          "minutes": 67,
+          "updated": "2026-12-02"
+        },
+        "viana do castelo": {
+          "km": 410.4,
+          "minutes": 273,
+          "updated": "2026-12-02"
+        },
+        "vila real": {
+          "km": 423.2,
+          "minutes": 281,
+          "updated": "2026-12-02"
+        },
+        "viseu": {
+          "km": 316.6,
+          "minutes": 221,
+          "updated": "2026-12-02"
+        }
+      },
+      "failures": {}
+    },
     "38.54527,-8.92759": {
       "routes": {
         "aveiro": {
@@ -736,6 +451,101 @@
           "km": 329.3,
           "minutes": 232,
           "updated": "2026-12-02"
+        }
+      },
+      "failures": {}
+    },
+    "38.76754,-9.39682": {
+      "routes": {
+        "aveiro": {
+          "km": 260.1,
+          "minutes": 178,
+          "updated": "2026-11-10"
+        },
+        "beja": {
+          "km": 198.7,
+          "minutes": 148,
+          "updated": "2026-11-10"
+        },
+        "braga": {
+          "km": 388.4,
+          "minutes": 254,
+          "updated": "2026-11-10"
+        },
+        "braganca": {
+          "km": 510.5,
+          "minutes": 343,
+          "updated": "2026-11-10"
+        },
+        "castelo branco": {
+          "km": 249.5,
+          "minutes": 164,
+          "updated": "2026-11-10"
+        },
+        "coimbra": {
+          "km": 231.9,
+          "minutes": 154,
+          "updated": "2026-11-10"
+        },
+        "evora": {
+          "km": 153.9,
+          "minutes": 114,
+          "updated": "2026-11-10"
+        },
+        "faro": {
+          "km": 299.1,
+          "minutes": 203,
+          "updated": "2026-11-10"
+        },
+        "guarda": {
+          "km": 343.4,
+          "minutes": 224,
+          "updated": "2026-11-10"
+        },
+        "leiria": {
+          "km": 151.1,
+          "minutes": 108,
+          "updated": "2026-11-10"
+        },
+        "lisboa": {
+          "km": 28.8,
+          "minutes": 27,
+          "updated": "2026-11-10"
+        },
+        "portalegre": {
+          "km": 255.0,
+          "minutes": 173,
+          "updated": "2026-11-10"
+        },
+        "porto": {
+          "km": 337.6,
+          "minutes": 220,
+          "updated": "2026-11-10"
+        },
+        "santarem": {
+          "km": 105.7,
+          "minutes": 75,
+          "updated": "2026-11-10"
+        },
+        "setubal": {
+          "km": 70.7,
+          "minutes": 58,
+          "updated": "2026-11-10"
+        },
+        "viana do castelo": {
+          "km": 409.0,
+          "minutes": 269,
+          "updated": "2026-11-10"
+        },
+        "vila real": {
+          "km": 421.8,
+          "minutes": 277,
+          "updated": "2026-11-10"
+        },
+        "viseu": {
+          "km": 315.2,
+          "minutes": 217,
+          "updated": "2026-11-10"
         }
       },
       "failures": {}
@@ -3871,6 +3681,101 @@
           "km": 202.9,
           "minutes": 158,
           "updated": "2026-12-06"
+        }
+      },
+      "failures": {}
+    },
+    "41.40081,-8.21717": {
+      "routes": {
+        "aveiro": {
+          "km": 127.4,
+          "minutes": 97,
+          "updated": "2026-12-07"
+        },
+        "beja": {
+          "km": 505.2,
+          "minutes": 341,
+          "updated": "2026-12-07"
+        },
+        "braga": {
+          "km": 36.5,
+          "minutes": 37,
+          "updated": "2026-12-07"
+        },
+        "braganca": {
+          "km": 177.3,
+          "minutes": 127,
+          "updated": "2026-12-07"
+        },
+        "castelo branco": {
+          "km": 309.8,
+          "minutes": 226,
+          "updated": "2026-12-07"
+        },
+        "coimbra": {
+          "km": 174.9,
+          "minutes": 124,
+          "updated": "2026-12-07"
+        },
+        "evora": {
+          "km": 460.0,
+          "minutes": 306,
+          "updated": "2026-12-07"
+        },
+        "faro": {
+          "km": 605.6,
+          "minutes": 396,
+          "updated": "2026-12-07"
+        },
+        "guarda": {
+          "km": 206.8,
+          "minutes": 170,
+          "updated": "2026-12-07"
+        },
+        "leiria": {
+          "km": 235.4,
+          "minutes": 162,
+          "updated": "2026-12-07"
+        },
+        "lisboa": {
+          "km": 367.0,
+          "minutes": 246,
+          "updated": "2026-12-07"
+        },
+        "portalegre": {
+          "km": 344.6,
+          "minutes": 253,
+          "updated": "2026-12-07"
+        },
+        "porto": {
+          "km": 60.8,
+          "minutes": 50,
+          "updated": "2026-12-07"
+        },
+        "santarem": {
+          "km": 298.0,
+          "minutes": 200,
+          "updated": "2026-12-07"
+        },
+        "setubal": {
+          "km": 400.7,
+          "minutes": 266,
+          "updated": "2026-12-07"
+        },
+        "viana do castelo": {
+          "km": 91.5,
+          "minutes": 72,
+          "updated": "2026-12-07"
+        },
+        "vila real": {
+          "km": 64.2,
+          "minutes": 56,
+          "updated": "2026-12-07"
+        },
+        "viseu": {
+          "km": 131.4,
+          "minutes": 113,
+          "updated": "2026-12-07"
         }
       },
       "failures": {}
